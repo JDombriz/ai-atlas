@@ -1,6 +1,15 @@
 # Historial de cambios
 
-Todas las entregas del proyecto, con su fecha y su contenido. Una entrada por Release; el detalle del calendario, en [`ROADMAP.md`](ROADMAP.md).
+Todas las entregas del proyecto, con su fecha y su contenido. Una entrada por Release; el detalle de la hoja de ruta, en [`ROADMAP.md`](ROADMAP.md).
+
+## Sin publicar
+
+### Cambiado
+
+- **Cambio de cadencia en [`ROADMAP.md`](ROADMAP.md) y [`README.md`](README.md):** se sustituye el calendario semanal fijo por entregas por hitos completos y se actualiza el apartado «Autoría» con el perfil profesional del autor.
+- **Tono unificado en `camino/etapa-0-fundamentos/practica.md`:** pasa del tratamiento de *usted* al tuteo, en coherencia con el resto del repositorio.
+- **Catálogo (`catalogo/modelos/gemini-4-argon.md`):** pasa a `estado: en-revision` tras cumplirse el 1 de diciembre de 2026 la fecha anunciada de cambio de tarifa.
+- **Higiene del repositorio:** `_trabajo/` añadido a `.gitignore` y documentación de planificación y relevo en `docs/`.
 
 ## Entrega 1 — jueves 22 de octubre de 2026
 

@@ -155,5 +155,5 @@ Cada término procede de la sección «Definiciones» de una página; si dos pá
 
 ---
 
-*Glosario actualizado el 22 de octubre de 2026. Se compone a partir de las definiciones de las páginas: para cambiar una entrada, se cambia en la página.*
+*Glosario actualizado el 8 de diciembre de 2026. Se compone a partir de las definiciones de las páginas: para cambiar una entrada, se cambia en la página.*
 

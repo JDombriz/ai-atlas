@@ -17,7 +17,7 @@ traduccion_de:
 
 ## Qué hay que entregar
 
-Elija tres procesos reales de su trabajo y analícelos uno por uno, por escrito. En **al menos uno de los tres** la conclusión tiene que ser que no hace falta un modelo. Si los tres acaban en «sí», el análisis no se ha hecho con criterio: casi todos los entornos tienen procesos que se resuelven con reglas, con una consulta o con una persona y una lista de comprobación.
+Elige tres procesos reales de tu trabajo y analízalos uno por uno, por escrito. En **al menos uno de los tres** la conclusión tiene que ser que no hace falta un modelo. Si los tres acaban en «sí», el análisis no se ha hecho con criterio: casi todos los entornos tienen procesos que se resuelven con reglas, con una consulta o con una persona y una lista de comprobación.
 
 Un proceso sirve como candidato si se repite, tiene un responsable identificable y se puede describir en menos de una página. Algunos habituales: preparar un informe periódico, clasificar el correo que entra, cuadrar dos listados, revisar solicitudes con criterios conocidos, extraer datos de documentos con formato estable.
 
@@ -25,12 +25,12 @@ No hay que implementar nada. Lo que se entrega es el análisis, no el sistema. Y
 
 ## Cómo se hace
 
-1. **Elija los tres procesos.** Conviene que uno sea pequeño y mecánico: sirve para comprobar que el criterio de descarte se aplica también donde no hay ningún mérito en automatizar.
-2. **Describa el proceso actual** en cinco líneas: qué entra, qué sale, quién lo hace hoy, cuánto tiempo consume y cada cuánto se repite.
-3. **Pase las ocho condiciones de descarte** de la [página 5](05-donde-no-hace-falta-ia.md), una por una, y anote el resultado de cada una. Las que se cumplan son la base del veredicto.
-4. **Estime a grandes rasgos** el coste actual —horas al mes de persona— y, si la conclusión es que sí hace falta un modelo, el coste esperado por operación y el de revisar sus errores.
-5. **Proponga la alternativa** para los procesos descartados: reglas, consulta, búsqueda, un clasificador, una lista de comprobación o dejarlo como está.
-6. **Escriba el veredicto en una frase**, en términos de qué se hace y por qué.
+1. **Elige los tres procesos.** Conviene que uno sea pequeño y mecánico: sirve para comprobar que el criterio de descarte se aplica también donde no hay ningún mérito en automatizar.
+2. **Describe el proceso actual** en cinco líneas: qué entra, qué sale, quién lo hace hoy, cuánto tiempo consume y cada cuánto se repite.
+3. **Pasa las ocho condiciones de descarte** de la [página 5](05-donde-no-hace-falta-ia.md), una por una, y anota el resultado de cada una. Las que se cumplan son la base del veredicto.
+4. **Estima a grandes rasgos** el coste actual —horas al mes de persona— y, si la conclusión es que sí hace falta un modelo, el coste esperado por operación y el de revisar sus errores.
+5. **Propón la alternativa** para los procesos descartados: reglas, consulta, búsqueda, un clasificador, una lista de comprobación o dejarlo como está.
+6. **Escribe el veredicto en una frase**, en términos de qué se hace y por qué.
 
 ## Plantilla de análisis
 

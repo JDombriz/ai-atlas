@@ -12,7 +12,7 @@ licencia: Propietaria (términos de las API de Google)
 mantenido_por: Google
 ultima_verificacion: 2026-10-22
 verificado_por: pepe
-estado: activo
+estado: en-revision
 etiquetas: [contexto-largo, razonamiento, multimodal, precio-con-fecha]
 ---
 
@@ -26,4 +26,4 @@ El precio de lanzamiento **se dobla el 1 de diciembre de 2026** —4 $ y 20 $ po
 
 ## Notas de verificación
 
-HTTP 200 el 2026-10-22. Ventana, límites y calendario de precios leídos en la página del modelo y en la de precios de la API. Es el dato con caducidad más próxima del catálogo. No se ha llamado a la API.
+HTTP 200 el 2026-10-22. Ventana, límites y calendario de precios leídos en la página del modelo y en la de precios de la API. Es el dato con caducidad más próxima del catálogo. No se ha llamado a la API. Marcada `en-revision` el 2026-12-08 al haberse superado la fecha del cambio de tarifa (pendiente de verificación humana).
