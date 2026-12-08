@@ -149,8 +149,8 @@
 
 .atlas-author__badge {
   flex: none;
-  width: 120px;
-  height: 120px;
+  width: 138px;
+  height: 138px;
   border-radius: 50%;
   background: var(--gradient-sunset);
   padding: 4px;
@@ -295,7 +295,7 @@
     gap: 1.1rem;
   }
   .atlas-author__badge {
-    width: 96px;
-    height: 96px;
+    width: 110px;
+    height: 110px;
   }
 }
