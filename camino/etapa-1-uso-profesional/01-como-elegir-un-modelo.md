@@ -77,12 +77,22 @@ Precios por millón de tokens, verificados en las páginas de cada fabricante el
 | [Ministral 3 3B](../../catalogo/modelos/ministral-3-3b.md) | 0,10 $ | 0,10 $ | — | Apache 2.0 |
 | [Llama 4 Scout](../../catalogo/modelos/llama-4-scout.md) | sin precio de API | — | 10 M | Llama 4 Community |
 
+### La cuenta de las 4 000 incidencias
+
+Volviendo al equipo de soporte del principio: 4 000 incidencias al mes, a 1 000 tokens de entrada (instrucción + texto) y 200 de salida (categoría + motivo breve) por incidencia, son **4 M de tokens de entrada** y **0,8 M de salida** al mes. Con las tarifas de octubre de 2026:
+
+- **GPT-6 Luna** (0,10 $ / 0,50 $): 0,40 $ de entrada + 0,40 $ de salida = **0,80 $ al mes**.
+- **Claude Opus 5.5** (4 $ / 20 $): 16 $ de entrada + 16 $ de salida = **32 $ al mes** (40×).
+- **Claude Fable 5.1** (10 $ / 50 $): 40 $ de entrada + 40 $ de salida = **80 $ al mes** (100×).
+
+Dos detalles que saltan a la vista: aunque la salida es cinco veces más corta que la entrada, pesa exactamente **la mitad de la factura**; y sin medir antes si el modelo pequeño acierta el umbral exigido, es muy fácil pagar 40 o 100 veces más por costumbre.
+
 ## La letra pequeña que dobla la factura
 
 Cuatro cosas que no están en el titular y que cambian una decisión.
 
 - **El tramo de contexto largo se paga.** En la API de OpenAI, una petición con más de 272 000 tokens de entrada se factura al doble en entrada y caché, y con la salida un 50 % más cara, en toda la petición. Un contrato de doscientas páginas entra por ahí.
-- **El precio puede tener fecha.** Gemini 4 Argon cuesta 2 $ y 10 $ hasta el 30 de noviembre de 2026; a partir del 1 de diciembre, 4 $ y 20 $. Una estimación hecha hoy vale seis semanas.
+- **El precio puede tener fecha.** En octubre de 2026, Gemini 4 Argon se anunciaba a 2 $ y 10 $ hasta el 30 de noviembre, pasando a 4 $ y 20 $ a partir de diciembre. Una estimación sin fecha caduca en semanas.
 - **La caché es la palanca grande.** Si el prompt es el mismo en cada llamada —y en un uso repetido casi siempre lo es—, la parte repetida se cobra a una fracción: entre el 5 % y el 10 % de la entrada en los modelos de OpenAI. En un volumen alto, descuidar esto cuesta más que elegir mal el modelo.
 - **Los nombres cambian.** Un identificador de modelo concreto —`gpt-6.1-sol`, `claude-opus-5-5`— tiene fecha de retirada que el fabricante anuncia con meses, no con años. La integración hay que escribirla para poder cambiar de modelo sin rehacer el código.
 
@@ -118,6 +128,7 @@ Cuatro cosas que no están en el titular y que cambian una decisión.
 
 - Anterior: [El oficio en 2026](../etapa-0-fundamentos/06-el-oficio-en-2026.md)
 - Siguiente: [La instrucción: pedir bien y obtener algo usable](02-la-instruccion.md)
+- Receta práctica: [Montar un banco de diez casos antes de elegir modelo](../../recetas/banco-de-diez-casos.md)
 - Índice de la etapa: [Etapa 1 — Uso profesional](README.md)
 - Índice temático: [`../../INDEX.md`](../../INDEX.md)
 

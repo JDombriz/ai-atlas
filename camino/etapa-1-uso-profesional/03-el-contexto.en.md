@@ -112,6 +112,8 @@ What has to be carried into the new conversation is a paragraph: current state, 
 
 - [GPT-6.1 Sol](../../catalogo/modelos/gpt-6-1-sol.md), [Gemini 4 Argon](../../catalogo/modelos/gemini-4-argon.md) and [Llama 4 Scout](../../catalogo/modelos/llama-4-scout.md) — catalogue cards with the context window declared by each vendor, verified on 2026-10-22.
 - Rates and the 272,000-token rule: OpenAI pricing table — <https://developers.openai.com/api/docs/pricing> (consulted 2026-10-22).
+- *Lost in the Middle: How Language Models Use Long Contexts* — Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni et al., 2023 — <https://arxiv.org/abs/2307.03172> (consulted 2026-10-22). Measures the position effect: accuracy is higher when the relevant fact is at the beginning or the end, and drops when it sits in the middle. Independent evidence for the ordering rule on this page and the reason to put what changes at the end.
+- Prompt caching — Anthropic — <https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching> (consulted 2026-10-22). Multipliers documented by a second vendor: 1.25× input for cache writes and 0.1× for cache reads, with minor exceptions by model. Confirms that charging a fraction for a repeated prefix is not specific to one provider; each publishes its own figures.
 - Own check — the addresses on this page returned 200 on an HTTP request on 2026-10-22. The window figures are those each vendor declares; the effective use of a very long context has not been measured on this page and is worth measuring on the task itself.
 
 ## Continue

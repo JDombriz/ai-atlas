@@ -4,7 +4,7 @@ cuando: A choice has to be made between two or more models, or the one already i
 etapa_relacionada: 1
 tiempo_estimado: 2-3 h
 ultima_revision: 2026-10-22
-estado: borrador
+estado: publicado
 traduccion_de: 2026-10-22
 ---
 

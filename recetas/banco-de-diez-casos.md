@@ -4,7 +4,7 @@ cuando: Hay que decidir entre dos o más modelos, o comprobar si el que ya se us
 etapa_relacionada: 1
 tiempo_estimado: 2-3 h
 ultima_revision: 2026-10-22
-estado: borrador
+estado: publicado
 ---
 
 # Receta: montar un banco de diez casos antes de elegir modelo

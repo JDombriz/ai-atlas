@@ -108,8 +108,9 @@ A forty-line instruction is not maintained: nobody remembers why each sentence i
 ## References
 
 - *Building effective agents* — Anthropic, 2024 — <https://www.anthropic.com/engineering/building-effective-agents> (consulted 2026-10-22). Cited for its criterion of starting with the simple; it is vendor documentation, not a neutral source.
+- *The Prompt Report: A Systematic Survey of Prompt Engineering Techniques* — Schulhoff, Sander, Ilie, Balepur, Kahadze, Liu, Si et al., 2024 — <https://arxiv.org/abs/2406.06608> (consulted 2026-10-22). Independent academic survey cataloguing prompting techniques and their components. Backs that the five parts on this page are documented categories rather than advice from a single vendor; it does not back any specific performance figure.
 - [Ministral 3 3B](../../catalogo/modelos/ministral-3-3b.md) — catalogue card, for the limit of small models facing long instructions.
-- Own check — the two addresses on this page returned 200 on an HTTP request on 2026-10-22. The five-part method rests on no single source: it is craft practice, and what can be checked is the result, with the [bench of ten cases](../../recetas/banco-de-diez-casos.en.md).
+- Own check — the two addresses on this page returned 200 on an HTTP request on 2026-10-22. The five parts are cross-checked against the academic survey cited above; what can only be verified on your own task is the result, and that is what the [bench of ten cases](../../recetas/banco-de-diez-casos.en.md) is for.
 
 ## Continue
 
