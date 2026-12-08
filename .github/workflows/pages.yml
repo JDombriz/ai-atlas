@@ -16,6 +16,7 @@ on:
       - 'assets/**'
       - 'mkdocs.yml'
       - 'requirements-docs.txt'
+      - 'scripts/prepare_site.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
