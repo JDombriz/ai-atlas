@@ -160,9 +160,9 @@ def recoger_simples(root: Path, subdir: str) -> list[dict]:
     return salida
 
 
-def recoger_glosario(root: Path) -> list[tuple[str, str, str]]:
+def recoger_glosario(root: Path) -> list[tuple[str, str, str, str]]:
     """Términos definidos en secciones «## Definiciones» de cualquier página."""
-    terminos: dict[str, tuple[str, str]] = {}
+    terminos: dict[str, tuple[str, str, str]] = {}
     for p in sorted(root.rglob("*.md")):
         if any(
             part in {".github", "node_modules", ".git", "templates", "scripts", ".venv", ".site_docs", "site", "_trabajo", "docs"}
@@ -171,7 +171,8 @@ def recoger_glosario(root: Path) -> list[tuple[str, str, str]]:
             continue
         if p.name.endswith(".en.md"):
             continue
-        _, cuerpo = leer(p)
+        campos, cuerpo = leer(p)
+        titulo_pagina = campos.get("titulo") or p.stem
         for bloque in re.split(r"^##\s+", cuerpo, flags=re.M)[1:]:
             if not bloque.lower().startswith("definiciones"):
                 continue
@@ -180,9 +181,9 @@ def recoger_glosario(root: Path) -> list[tuple[str, str, str]]:
                 if m:
                     terminos.setdefault(
                         m.group("term").strip(),
-                        (m.group("def").strip(), rel(p, root)),
+                        (m.group("def").strip(), rel(p, root), titulo_pagina),
                     )
-    return [(t, d, r) for t, (d, r) in sorted(terminos.items(), key=lambda x: x[0].lower())]
+    return [(t, d, r, tp) for t, (d, r, tp) in sorted(terminos.items(), key=lambda x: x[0].lower())]
 
 
 MESES = [
@@ -212,6 +213,17 @@ def escribir_index(root: Path, etapas, fichas, recetas, comparativas, decisiones
     )
 
     l.append("## El camino, en orden\n")
+    punto = root / "camino" / "00-punto-de-partida.md"
+    if punto.exists():
+        pc, _ = leer(punto)
+        nombre_p = pc.get("titulo") or "Punto de partida"
+        preg_p = pc.get("pregunta", "")
+        linea_p = f"- [{nombre_p}](camino/00-punto-de-partida.md)"
+        if preg_p:
+            linea_p += f" — {preg_p}"
+        if (root / "camino" / "00-punto-de-partida.en.md").exists():
+            linea_p += " · [English](camino/00-punto-de-partida.en.md)"
+        l.append(linea_p + "\n")
     if not etapas:
         l.append("*(sin etapas publicadas todavía)*\n")
     for e in etapas:
@@ -242,7 +254,11 @@ def escribir_index(root: Path, etapas, fichas, recetas, comparativas, decisiones
     for r in recetas:
         nombre = r["campos"].get("titulo") or Path(r["ruta"]).stem
         cuando = r["campos"].get("cuando", "")
-        l.append(f"- [{nombre}]({r['ruta']})" + (f" — {cuando}" if cuando else ""))
+        linea = f"- [{nombre}]({r['ruta']})" + (f" — {cuando}" if cuando else "")
+        en_receta = root / Path(r["ruta"]).with_name(Path(r["ruta"]).stem + ".en.md")
+        if en_receta.exists():
+            linea += f" · [English]({rel(en_receta, root)})"
+        l.append(linea)
     l.append("")
 
     l.append("## Por consulta\n")
@@ -284,10 +300,15 @@ def escribir_index(root: Path, etapas, fichas, recetas, comparativas, decisiones
             )
         l.append("")
 
+    activas = [f for f in fichas if f.get("estado") == "activo"]
+    en_revision = [f for f in fichas if f.get("estado") == "en-revision"]
     archivadas = [f for f in fichas if f.get("estado") == "archivado"]
-    l.append(f"\n---\n\nFichas activas: {len(fichas) - len(archivadas)}. "
-             f"Archivadas: {len(archivadas)}. Páginas del camino: "
-             f"{sum(len(e['paginas']) for e in etapas)}.\n")
+    total_paginas = sum(len(e["paginas"]) for e in etapas) + (1 if punto.exists() else 0)
+    resumen = f"Fichas activas: {len(activas)}."
+    if en_revision:
+        resumen += f" En revisión: {len(en_revision)}."
+    resumen += f" Archivadas: {len(archivadas)}. Páginas del camino: {total_paginas}."
+    l.append(f"\n---\n\n{resumen}\n")
     l.append(
         f"*Índice actualizado el {hoy}. Se compone a partir del contenido del "
         "repositorio: las correcciones van a la página, no aquí.*\n"
@@ -304,8 +325,8 @@ def escribir_glosario(terminos) -> str:
     )
     if not terminos:
         l.append("*(sin términos definidos todavía)*\n")
-    for termino, definicion, ruta in terminos:
-        l.append(f"- **{termino}** — {definicion}  \n  → [{ruta}]({ruta})")
+    for termino, definicion, ruta, titulo_pagina in terminos:
+        l.append(f"- **{termino}** — {definicion}  \n  → [{titulo_pagina}]({ruta})")
     l.append("")
     l.append(
         f"---\n\n*Glosario actualizado el {hoy}. Se compone a partir de las definiciones "
@@ -318,6 +339,9 @@ def escribir_llms(root, etapas, fichas, recetas) -> str:
     l = ["# AI Atlas", "", f"> {DESCRIPCION}", ""]
     l.append("## Camino")
     l.append("")
+    if (root / "camino" / "00-punto-de-partida.md").exists():
+        l.append("- Punto de partida: camino/00-punto-de-partida.md")
+        l.append("")
     for e in etapas:
         c = e["campos"]
         l.append(f"### Etapa {c.get('etapa','?')} — {c.get('titulo', e['dir'])}")

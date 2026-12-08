@@ -103,7 +103,7 @@ What has to be carried into the new conversation is a paragraph: current state, 
 ## Definitions
 
 - **Context**: all the text handed to the model on a call: instruction, history, documents and question.
-- **Context budget**: the distribution of the available space among those parts, with its cost in tokens.
+- **Context budget**: the distribution of available space in the context window among instruction, history, documents and question, together with its cost in tokens.
 - **Prompt cache**: the discount a vendor applies when the prefix of the request is identical to the previous one's.
 - **Trimming**: discarding the oldest messages when the conversation exceeds the window.
 - **Retrieval**: locating the relevant fragment before calling the model, instead of sending it the whole document.
