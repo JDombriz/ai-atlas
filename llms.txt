@@ -29,7 +29,7 @@ Criterio de salida: Elegir modelo para una tarea concreta y justificarlo con una
 
 - Claude Fable 5.1 (modelo, etapa-1, pago, idioma en): https://platform.claude.com/docs/en/models/fable-5-1/overview [ficha: catalogo/modelos/claude-fable-5-1.md, verificado 2026-10-22, estado activo]
 - Claude Opus 5.5 (modelo, etapa-1, pago, idioma en): https://platform.claude.com/docs/en/models/opus-5-5/overview [ficha: catalogo/modelos/claude-opus-5-5.md, verificado 2026-10-22, estado activo]
-- Gemini 4 Argon (modelo, etapa-1, pago, idioma en): https://ai.google.dev/gemini-api/docs/models/gemini-4-argon [ficha: catalogo/modelos/gemini-4-argon.md, verificado 2026-10-22, estado activo]
+- Gemini 4 Argon (modelo, etapa-1, pago, idioma en): https://ai.google.dev/gemini-api/docs/models/gemini-4-argon [ficha: catalogo/modelos/gemini-4-argon.md, verificado 2026-10-22, estado en-revision]
 - GPT-6.1 Sol (modelo, etapa-1, pago, idioma en): https://developers.openai.com/api/docs/models/gpt-6.1-sol [ficha: catalogo/modelos/gpt-6-1-sol.md, verificado 2026-10-22, estado activo]
 - GPT-6 Luna (modelo, etapa-1, pago, idioma en): https://developers.openai.com/api/docs/models/gpt-6-luna [ficha: catalogo/modelos/gpt-6-luna.md, verificado 2026-10-22, estado activo]
 - Llama 4 Scout (modelo, etapa-1, gratuito-con-limites, idioma en): https://llama.com/models/llama-4 [ficha: catalogo/modelos/llama-4-scout.md, verificado 2026-10-22, estado activo]

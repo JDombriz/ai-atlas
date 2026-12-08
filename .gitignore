@@ -17,6 +17,9 @@ venv/
 lychee/
 lychee-out/
 
-# Sitio estático (Release v0.3)
+# Sitio estático (MkDocs Material)
 site/
 .cache/
+
+# Notas y borradores locales (no públicos)
+_trabajo/

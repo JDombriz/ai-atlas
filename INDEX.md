@@ -51,7 +51,7 @@ Objetivo: Trabajar con modelos como herramienta diaria, con criterio para elegir
 |:--|:--|:--|:--|:--|:--|:--|
 | [Claude Fable 5.1](catalogo/modelos/claude-fable-5-1.md) | etapa-1 | modelo | pago | en | 2026-10-22 | activo |
 | [Claude Opus 5.5](catalogo/modelos/claude-opus-5-5.md) | etapa-1 | modelo | pago | en | 2026-10-22 | activo |
-| [Gemini 4 Argon](catalogo/modelos/gemini-4-argon.md) | etapa-1 | modelo | pago | en | 2026-10-22 | activo |
+| [Gemini 4 Argon](catalogo/modelos/gemini-4-argon.md) | etapa-1 | modelo | pago | en | 2026-10-22 | en-revision |
 | [GPT-6 Luna](catalogo/modelos/gpt-6-luna.md) | etapa-1 | modelo | pago | en | 2026-10-22 | activo |
 | [GPT-6.1 Sol](catalogo/modelos/gpt-6-1-sol.md) | etapa-1 | modelo | pago | en | 2026-10-22 | activo |
 | [Llama 4 Scout](catalogo/modelos/llama-4-scout.md) | etapa-1 | modelo | gratuito-con-limites | en | 2026-10-22 | activo |
@@ -80,5 +80,5 @@ Objetivo: Trabajar con modelos como herramienta diaria, con criterio para elegir
 
 Fichas activas: 20. Archivadas: 0. Páginas del camino: 13.
 
-*Índice actualizado el 22 de octubre de 2026. Se compone a partir del contenido del repositorio: las correcciones van a la página, no aquí.*
+*Índice actualizado el 8 de diciembre de 2026. Se compone a partir del contenido del repositorio: las correcciones van a la página, no aquí.*
 

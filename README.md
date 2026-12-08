@@ -29,11 +29,11 @@ Las reglas completas están en AGENTS.md.
 
 **Documentación sobre inteligencia artificial con un camino de cero a nivel profesional.**
 
-![estado](https://img.shields.io/badge/estado-entrega%201%20publicada%20%C2%B7%2022%20de%20octubre%20de%202026-1F4E79?style=flat-square)
-![entregas](https://img.shields.io/badge/entregas-una%20cada%20lunes-1F4E79?style=flat-square)
+![estado](https://img.shields.io/badge/estado-v0.1%20%2B%20Entrega%201%20publicadas-1F4E79?style=flat-square)
+![entregas](https://img.shields.io/badge/entregas-por%20hitos-1F4E79?style=flat-square)
 ![licencia](https://img.shields.io/badge/licencia-MIT%20%2B%20CC%20BY%204.0-1F4E79?style=flat-square)
 
-> **Publiqué la entrega 1 el jueves 22 de octubre de 2026**, cuatro días antes de la fecha prevista: doce fichas semilla y ocho fichas de modelos en el catálogo, la receta del banco de diez casos y las páginas 1 a 3 de la Etapa 1, en español y en inglés. La siguiente, el lunes 2 de noviembre, trae la receta para elegir un modelo. El calendario completo está en [`ROADMAP.md`](ROADMAP.md).
+> **Actualización de cadencia (8 de diciembre de 2026):** tras publicar la Release v0.1 (Etapa 0 completa) y la Entrega 1 (20 fichas, receta del banco de diez casos y páginas 1–3 de la Etapa 1), paso de un calendario semanal rígido a **entregas por hitos completos**. El siguiente paso es publicar el atlas como sitio web estático, añadir diagramas y código ejecutable a la Etapa 1, y abrir la sección de decisiones de arquitectura. El detalle está en [`ROADMAP.md`](ROADMAP.md).
 
 ## Qué es
 
@@ -82,16 +82,17 @@ Cada etapa tiene cuatro piezas: índice con criterio de salida, documentación, 
 
 Por [`camino/00-punto-de-partida.md`](camino/00-punto-de-partida.md) —para comprobar que no te falta el oficio— y después por la [Etapa 0](camino/etapa-0-fundamentos/README.md), de principio a fin. Si buscas algo concreto, el [índice temático](INDEX.md) y el [glosario](GLOSSARY.md) están para eso; y la [práctica de la Etapa 0](camino/etapa-0-fundamentos/practica.md) es la forma más rápida de comprobar si lo leído ha servido.
 
-## Calendario
+## Hoja de ruta
 
-| Publicación | Entrega |
-|:--|:--|
-| **sáb 10 oct 2026** | **Release v0.1** — Etapa 0 completa: documentación, práctica y recursos. *Publicada* |
-| **jue 22 oct 2026** | **Entrega 1** — 12 fichas semilla y 8 fichas de modelos, la receta del banco de diez casos y la Etapa 1 con sus páginas 1–3. *Publicada* |
-| lun 2 nov 2026 | Receta: elegir un modelo para una tarea concreta |
-| lun 9 nov 2026 | Etapa 1, páginas 4–5 + práctica + fichas de herramientas |
+| Hito | Contenido | Estado |
+|:--|:--|:--|
+| **Release v0.1** (10 oct 2026) | Etapa 0 completa: documentación, práctica y recursos | *Publicada* |
+| **Entrega 1** (22 oct 2026) | 12 fichas semilla, 8 fichas de modelos, receta del banco de diez casos y Etapa 1 (páginas 1–3) | *Publicada* |
+| **Sitio web y capa visual** | Publicación en GitHub Pages (MkDocs Material) y diagramas en Etapa 1 y recetas | *En curso* |
+| **Release v0.2** | Cierre de la Etapa 1 (páginas 4–5, práctica) y script ejecutable del banco de diez casos | *Planificada* |
+| **Release v0.3** | Primeras decisiones de arquitectura (`referencia/decisiones/`) y arranque de la Etapa 2 | *Planificada* |
 
-Las once entregas del primer trimestre, con sus fechas y su estado, están en [`ROADMAP.md`](ROADMAP.md). Publico el calendario y, cuando lo incumplo, lo corrijo en público con el motivo.
+El detalle completo y los motivos del cambio de calendario están en [`ROADMAP.md`](ROADMAP.md). Publico el plan y, cuando lo cambio, dejo anotado el motivo en público.
 
 ## Cómo lo mantengo
 
@@ -103,7 +104,7 @@ Las once entregas del primer trimestre, con sus fechas y su estado, están en [`
 
 ## Contribuir
 
-Abro las secciones a contribuciones **cuando están publicadas y con sus referencias verificadas**, no antes. Propuestas de ficha en el catálogo a partir de la v0.2 (16 de noviembre), correcciones y traducciones desde la v0.3 (14 de diciembre), y propuestas de cambio de criterio desde la v0.4 (1 de febrero). Mientras tanto, lo único que puede llegar de fuera es un aviso de error factual o de enlace roto.
+Abro las secciones a contribuciones **cuando están publicadas y con sus referencias verificadas**, no antes. Propuestas de ficha en el catálogo a partir de la v0.2, correcciones y traducciones desde la v0.3, y propuestas de cambio de criterio desde la v0.4. Mientras tanto, lo único que puede llegar de fuera es un aviso de error factual o de enlace roto.
 
 Las reglas están en [`CONTRIBUTING.md`](CONTRIBUTING.md); quién decide qué y cómo se cambia de opinión, en [`GOVERNANCE.md`](GOVERNANCE.md); y lo que espero de quien participa, en [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md). También pueden proponer asistentes de IA, con una condición: **proponer sí, verificar no**. La plantilla «propuesta asistida» y las reglas para ellos están en [`AGENTS.md`](AGENTS.md).
 
@@ -117,7 +118,9 @@ Los detalles, en [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md).
 
 ## Autoría
 
-Me llamo Pepe. La idea, el enfoque y el criterio son míos: qué entra, en qué orden y con qué tono. El texto pasa por mi mano —hay secciones reescritas, otras corregidas línea a línea y otras descartadas— y no publico una página sin haberla leído y aprobado.
+Me llamo **Pepe** (José Domingo Dombriz). Llevo más de quince años trabajando en la intersección entre tecnología y negocio: desarrollo de software, dirección de proyectos, automatización de procesos y preventa tecnológica en transformación digital e IA (certificado como *Microsoft AI Transformation Leader* y *Azure Fundamentals*). Puedes ver mi trayectoria profesional en [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-domingo-dombriz-rodr%C3%ADguez-04b85a170/).
+
+La idea, el enfoque y el criterio de este atlas son míos: qué entra, en qué orden y con qué tono. El texto pasa por mi mano —hay secciones reescritas, otras corregidas línea a línea y otras descartadas— y no publico una página sin haberla leído y aprobado.
 
 La elaboración es **híbrida**, y lo digo sin adornos: uso herramientas de IA para rastrear las fuentes, comprobar que los enlaces respondan y que las licencias sean las que se dicen, ordenar el material, redactar borradores, traducir y mantener los índices. El criterio es mío, y la responsabilidad también: si algo está mal aquí, el error es mío y no de la herramienta.
 
