@@ -92,7 +92,7 @@ En cualquier caso, enviar código o datos a un servicio externo es una decisión
 
 ## Cuándo no aplica
 
-Esta página describe el oficio, no las herramientas del día. La elección de modelos concretos, con sus precios y límites, es materia de la Etapa 1 (Uso profesional, en preparación); el diseño de flujos con estado, de la Etapa 2 (Ingeniería, en preparación); y la operación, la evaluación y el control del gasto, de la Etapa 4 (Producción, en preparación).
+Esta página describe el oficio, no las herramientas del día. La elección de modelos concretos, con sus precios y límites, es materia de la [Etapa 1 — Uso profesional](../etapa-1-uso-profesional/README.md); el diseño de flujos con estado, de la Etapa 2 (Ingeniería, en preparación); y la operación, la evaluación y el control del gasto, de la Etapa 4 (Producción, en preparación).
 
 Tampoco pretende predecir el futuro próximo. Los años recientes desaconsejan cualquier extrapolación: casi todos los pronósticos cuantitativos de los últimos cuatro años se han quedado cortos o largos en muy poco tiempo.
 

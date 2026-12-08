@@ -92,7 +92,7 @@ In any case, sending code or data to an external service is a decision of the or
 
 ## When it does not apply
 
-This page describes the craft, not the tools of the day. The choice of specific models, with their prices and limits, is a matter for Stage 1 (Professional use, in preparation); the design of stateful workflows, for Stage 2 (Engineering, in preparation); and operation, evaluation and control of spending, for Stage 4 (Production, in preparation).
+This page describes the craft, not the tools of the day. The choice of specific models, with their prices and limits, is a matter for [Stage 1 — Professional use](../etapa-1-uso-profesional/README.en.md); the design of stateful workflows, for Stage 2 (Engineering, in preparation); and operation, evaluation and control of spending, for Stage 4 (Production, in preparation).
 
 Nor does it claim to predict the near future. Recent years discourage any extrapolation: almost all the quantitative forecasts of the last four years have fallen short or overshot in a very short time.
 

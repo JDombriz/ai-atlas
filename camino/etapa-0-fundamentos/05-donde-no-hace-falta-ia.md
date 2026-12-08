@@ -17,7 +17,7 @@ traduccion_de:
 
 Esta es la página más rentable de la etapa, y va a contracorriente de casi todo lo que se lee sobre el tema. Elegir bien un modelo ahorra tiempo; descartar un sistema que no hacía falta ahorra un coste todos los meses, una superficie de fallo nueva y una discusión periódica sobre por qué el resultado cambia.
 
-Piense en el taller de carreras. Cada temporada alguien propone tres cosas «con inteligencia artificial»: cuadrar los albaranes de las piezas, decidir cuántos juegos de gomas cargar en el camión y redactar el informe que se le manda al cliente después de cada carrera. Las tres suenan igual y las tres son casos completamente distintos. Una se resuelve con una consulta, la segunda probablemente sí pide un modelo y la tercera es un asistente con revisión humana. Poner el mismo sistema en las tres es lo que en este material se llama **agentificación forzada**: meter un modelo delante de un procedimiento que ya funcionaba. Ocurre por dos caminos: por presión comercial —hay que ofrecer algo con inteligencia artificial— y por comodidad técnica, porque montar un agente entretiene más que leer un procedimiento y automatizarlo.
+Piensa en el taller de carreras. Cada temporada alguien propone tres cosas «con inteligencia artificial»: cuadrar los albaranes de las piezas, decidir cuántos juegos de gomas cargar en el camión y redactar el informe que se le manda al cliente después de cada carrera. Las tres suenan igual y las tres son casos completamente distintos. Una se resuelve con una consulta, la segunda probablemente sí pide un modelo y la tercera es un asistente con revisión humana. Poner el mismo sistema en las tres es lo que en este material se llama **agentificación forzada**: meter un modelo delante de un procedimiento que ya funcionaba. Ocurre por dos caminos: por presión comercial —hay que ofrecer algo con inteligencia artificial— y por comodidad técnica, porque montar un agente entretiene más que leer un procedimiento y automatizarlo.
 
 ## Ocho condiciones que descartan un modelo
 
@@ -67,7 +67,7 @@ flowchart TD
 ```
 
 > [!NOTE]
-> Conviene acompañar el recorrido con una cuenta elemental, hecha con números propios y no estimados: cuánto cuesta construirlo, cuánto evaluarlo, cuánto cada uso, cuánto revisar los errores que cometa y cuánto cuesta hoy el proceso tal como está. En la Etapa 1 (Uso profesional, en preparación) se desarrolla ese cálculo. Aquí basta con una regla: una cifra sin origen no sirve para decidir.
+> Conviene acompañar el recorrido con una cuenta elemental, hecha con números propios y no estimados: cuánto cuesta construirlo, cuánto evaluarlo, cuánto cada uso, cuánto revisar los errores que cometa y cuánto cuesta hoy el proceso tal como está. En la [Etapa 1 — Uso profesional](../etapa-1-uso-profesional/README.md) se desarrolla ese cálculo. Aquí basta con una regla: una cifra sin origen no sirve para decidir.
 
 ## Lo que cuesta la agentificación forzada
 

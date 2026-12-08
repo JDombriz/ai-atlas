@@ -177,7 +177,7 @@ Luego pegó el papel con cinta de carrocero en el carro de herramientas, apagó 
 - Anterior: [Punto de partida](../00-punto-de-partida.md)
 - Siguiente: [De Turing a AlexNet: la historia hasta 2012](02-historia-hasta-2012.md)
 - Para decidir cuándo un problema no necesita nada de esto: [Dónde no hace falta inteligencia artificial](05-donde-no-hace-falta-ia.md)
-- Para lo que viene después —elegir modelo, diseñar flujos con estado, operar en producción—: etapas 1 a 4 del camino, en preparación
+- Para lo que viene después —elegir modelo, diseñar flujos con estado, operar en producción—: [Etapa 1 — Uso profesional](../etapa-1-uso-profesional/README.md) y etapas 2 a 4 del camino
 - Índice de la etapa: [Etapa 0 — Fundamentos](README.md)
 - Índice temático: [`../../INDEX.md`](../../INDEX.md)
 

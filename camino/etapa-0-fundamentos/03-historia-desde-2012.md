@@ -17,6 +17,13 @@ traduccion_de:
 
 A partir de 2012 el vocabulario se llena de palabras que se usan sin definirlas: aprendizaje profundo, transformador, preentrenamiento, ajuste por preferencias, multimodal, modelo de razonamiento, agente. Este tramo sitúa cada una en su momento y explica qué permitió que las cosas se hicieran de otra manera. Es, también, la parte de la historia que más rápido envejece, y por eso lleva fecha de revisión en la cabecera. Lo anterior a 2012 ya no se mueve; lo de los últimos tres años, sí.
 
+```mermaid
+flowchart LR
+  T1["2014–2017<br/>Atención, ResNet<br/>y Transformador"] --> T2["2018–2020<br/>Preentrenamiento<br/>y aprendizaje en contexto"]
+  T2 --> T3["2021–2023<br/>Multimodal, RLHF<br/>y pesos abiertos"]
+  T3 --> T4["2024+<br/>Razonamiento, MCP<br/>y agentes"]
+```
+
 ## 2014 · Las secuencias dejan de tener longitud fija
 
 Dos trabajos del mismo año permiten traducir una secuencia de cualquier longitud a otra: la arquitectura de codificador y descodificador, y unos meses después el mecanismo de atención, que deja al descodificador mirar cada parte de la entrada. En paralelo, las redes generativas antagónicas plantean el aprendizaje generativo como una competición entre dos redes.

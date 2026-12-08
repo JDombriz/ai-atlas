@@ -50,7 +50,7 @@ Entregar por escrito el análisis de tres procesos propios, indicando en cuáles
 
 ## Recursos
 
-[`recursos.md`](recursos.md) — las fuentes que sostienen lo que afirma la etapa, las lecturas de criterio y la evidencia disponible sobre el oficio, cada una con la razón por la que está y el caso en que no conviene leerla. Las fichas normalizadas del catálogo se incorporan en la entrega siguiente.
+[`recursos.md`](recursos.md) — las fuentes que sostienen lo que afirma la etapa, las lecturas de criterio y la evidencia disponible sobre el oficio, cada una con la razón por la que está, el caso en que no conviene leerla y el enlace a su ficha en el catálogo.
 
 ## Notas de la etapa
 
@@ -58,14 +58,11 @@ Entregar por escrito el análisis de tres procesos propios, indicando en cuáles
 - **Nada de épica.** La historia se cuenta por sus consecuencias técnicas y económicas, no por sus protagonistas: los inviernos de la IA explican tanto como los veranos.
 - **El corte en 2012** no es una comodidad de paginación: separa dos formas distintas de trabajar, la que codifica el conocimiento y la que lo aprende de los datos.
 - **Lo que no se puede respaldar, no se afirma.** En la página 3 se declara expresamente que no hay cifras públicas consolidadas sobre productividad, y en la 2 se advierte de que las cifras de ahorro atribuidas a los sistemas expertos de los años ochenta proceden de testimonios y no de cuentas auditables.
-- 2026-10-10: etapa creada como borrador con la lista de páginas.
-- 2026-10-10: las seis páginas, la práctica y los recursos quedan redactados y con las referencias comprobadas, para revisión humana.
-- 2026-10-10: **revisada y aprobada por el autor; Etapa 0 publicada** con la Release v0.1. El texto en inglés se publica con esta misma entrega, en los archivos hermanos `*.en.md`.
 
 ## Continuar
 
 - Etapa anterior: ninguna. La precede el [punto de partida del camino](../00-punto-de-partida.md), que fija qué se da por sabido y dónde cubrirlo.
-- Etapa siguiente: Etapa 1 (Uso profesional, en preparación)
+- Etapa siguiente: [Etapa 1 — Uso profesional](../etapa-1-uso-profesional/README.md)
 
 ---
 
