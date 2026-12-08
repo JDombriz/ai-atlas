@@ -17,7 +17,7 @@ estado: borrador
 
 > **Objetivo:** trabajar con modelos como herramienta diaria, con criterio para elegirlos, para darles contexto y para saber lo que cuesta cada uso.
 
-La Etapa 0 enseñó de qué se habla cuando se habla de inteligencia artificial y, sobre todo, cuándo no hace falta. Esta etapa responde a la pregunta siguiente, que es la que llega el lunes por la mañana: **con seis modelos disponibles y precios que se diferencian en cien veces, ¿cuál se usa para esto, qué se le da y cuánto va a costar**.
+La Etapa 0 enseñó de qué se habla cuando se habla de inteligencia artificial y, sobre todo, cuándo no hace falta. Esta etapa responde a la pregunta siguiente, que es la que llega el lunes por la mañana: **con ocho modelos en catálogo y precios que se diferencian en cien veces, ¿cuál se usa para esto, qué se le da y cuánto va a costar**.
 
 No se aprende aquí a construir sistemas. Se aprende a usar bien una herramienta que ya está instalada, que rara vez se usa bien y que se factura por unidades.
 
@@ -52,6 +52,7 @@ Recuperación de documentos, memoria persistente, grafos de pasos y evaluación 
 ## Continuar
 
 - Etapa anterior: [Etapa 0 — Fundamentos](../etapa-0-fundamentos/README.md)
+- Primera página: [Cómo elegir un modelo para una tarea](01-como-elegir-un-modelo.md)
 - Índice temático: [`../../INDEX.md`](../../INDEX.md)
 
 ---

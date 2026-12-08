@@ -77,12 +77,22 @@ Prices per million tokens, verified on each vendor's pages on 2026-10-22. The co
 | [Ministral 3 3B](../../catalogo/modelos/ministral-3-3b.md) | $0.10 | $0.10 | — | Apache 2.0 |
 | [Llama 4 Scout](../../catalogo/modelos/llama-4-scout.md) | no API price | — | 10M | Llama 4 Community |
 
+### The arithmetic on 4,000 tickets
+
+Back to the support team at the start: 4,000 tickets a month, at 1,000 input tokens (instruction + ticket text) and 200 output tokens (category + short reason) per ticket, comes to **4M input tokens** and **0.8M output tokens** a month. At October 2026 rates:
+
+- **GPT-6 Luna** ($0.10 / $0.50): $0.40 input + $0.40 output = **$0.80 a month**.
+- **Claude Opus 5.5** ($4 / $20): $16 input + $16 output = **$32 a month** (40×).
+- **Claude Fable 5.1** ($10 / $50): $40 input + $40 output = **$80 a month** (100×).
+
+Two things stand out: even though the output is five times shorter than the input, it accounts for **half the bill**; and without checking first whether the small model hits the required threshold, it is easy to pay 40 or 100 times more out of habit.
+
 ## The small print that doubles the bill
 
 Four things that are not in the headline and that change a decision.
 
 - **The long-context band is charged.** In OpenAI's API, a request with more than 272,000 input tokens is billed at double the rate for input and cache, with output 50 % dearer, across the whole request. A two-hundred-page contract goes through there.
-- **A price can carry an expiry date.** Gemini 4 Argon costs $2 and $10 until 30 November 2026; from 1 December, $4 and $20. An estimate made today is good for six weeks.
+- **A price can carry an expiry date.** In October 2026, Gemini 4 Argon was listed at $2 and $10 until 30 November, rising to $4 and $20 from December onwards. An undated estimate expires in weeks.
 - **Cache is the big lever.** If the prompt is the same on every call —and on a repeated use it almost always is—, the repeated part is charged at a fraction: between 5 % and 10 % of input on OpenAI's models. At high volume, neglecting this costs more than choosing the wrong model.
 - **Names change.** A specific model identifier —`gpt-6.1-sol`, `claude-opus-5-5`— has a retirement date that the vendor announces months, not years, ahead. The integration has to be written so the model can be changed without redoing the code.
 
@@ -118,6 +128,7 @@ Four things that are not in the headline and that change a decision.
 
 - Previous: [The trade in 2026](../etapa-0-fundamentos/06-el-oficio-en-2026.en.md)
 - Next: [The instruction: asking well and getting something usable](02-la-instruccion.en.md)
+- Practical recipe: [Building a bench of ten cases before choosing a model](../../recetas/banco-de-diez-casos.en.md)
 - Stage index: [Stage 1 — Professional use](README.en.md)
 - Subject index: [`../../INDEX.md`](../../INDEX.md)
 

@@ -19,7 +19,7 @@ traduccion_de: 2026-10-22
 
 > **Objective:** work with models as a daily tool, with judgement to choose them, to give them context and to know what each use costs.
 
-Stage 0 taught what is meant when artificial intelligence is spoken of and, above all, when it is not needed. This stage answers the next question, the one that arrives on Monday morning: **with six models available and prices that differ a hundredfold, which one is used for this, what do you give it, and how much is it going to cost**.
+Stage 0 taught what is meant when artificial intelligence is spoken of and, above all, when it is not needed. This stage answers the next question, the one that arrives on Monday morning: **with eight models in the catalogue and prices that differ a hundredfold, which one is used for this, what do you give it, and how much is it going to cost**.
 
 What is not learned here is how to build systems. What is learned is how to use well a tool that is already installed, that is rarely used well and that is billed by the unit.
 
@@ -33,7 +33,7 @@ What is not learned here is how to build systems. What is learned is how to use 
 
 ## Prerequisite
 
-Stage 0 closed, with its exercise handed in. Nothing more of the subject is assumed than what was seen there. The craft of programming is taken as known at the level of the [path's starting point](../00-punto-de-partida.md): editor, terminal, Git and some Python or JavaScript. The pages of this stage do not require writing code; the test bench in the [recipe](../../recetas/banco-de-diez-casos.en.md) does ask for a while at the terminal or a spreadsheet.
+Stage 0 closed, with its exercise handed in. Nothing more of the subject is assumed than what was seen there. The craft of programming is taken as known at the level of the [path's starting point](../00-punto-de-partida.en.md): editor, terminal, Git and some Python or JavaScript. The pages of this stage do not require writing code; the test bench in the [recipe](../../recetas/banco-de-diez-casos.en.md) does ask for a while at the terminal or a spreadsheet.
 
 ## Exit criterion
 
@@ -54,6 +54,7 @@ Document retrieval, persistent memory, step graphs and systematic evaluation: th
 ## Continue
 
 - Previous stage: [Stage 0 — Foundations](../etapa-0-fundamentos/README.en.md)
+- First page: [How to choose a model for a task](01-como-elegir-un-modelo.en.md)
 - Subject index: [`../../INDEX.md`](../../INDEX.md)
 
 ---
