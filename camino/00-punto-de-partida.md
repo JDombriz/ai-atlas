@@ -17,7 +17,7 @@ traduccion_de:
 
 Fija dónde empieza el «cero» de este material. El camino arranca en cero **en inteligencia artificial**: no se presupone que se sepa nada de la materia. Sí se presupone el oficio de programar, porque a partir de la Etapa 2 se leen y se escriben programas, se levantan servicios y se trabaja con repositorios.
 
-Esta página existe para que nadie llegue a la Etapa 0 sin los rudimentos y lo descubra tres páginas más adelante. Si ya maneja un editor, una terminal y Git, y ha escrito algo de código, puede pasar directamente a la [Etapa 0 — Fundamentos](etapa-0-fundamentos/README.md). Si no, aquí está lo mínimo para llegar en condiciones, con tiempos orientativos y sin ceremonia.
+Esta página existe para que nadie llegue a la Etapa 0 sin los rudimentos y lo descubra tres páginas más adelante. Si ya manejas un editor, una terminal y Git, y has escrito algo de código, puedes pasar directamente a la [Etapa 0 — Fundamentos](etapa-0-fundamentos/README.md). Si no, aquí está lo mínimo para llegar en condiciones, con tiempos orientativos y sin ceremonia.
 
 ## Qué se da por sabido
 

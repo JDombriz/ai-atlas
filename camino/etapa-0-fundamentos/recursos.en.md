@@ -21,9 +21,6 @@ None of these resources is compulsory for closing the stage: the exit criterion 
 
 Each entry carries the reason it is here and the case in which it is not worth reading. The latter is as useful as the former: there are admirable documents that at this stage waste your time.
 
-> [!NOTE]
-> **Delivery note (22 October 2026).** The twelve seed cards are now in the catalogue: the eight sources under «The sources that sustain the stage» and the four under «Evidence on the trade». Each title links to its card, and the link to the source is kept beside it. The six criteria readings are incorporated in a later delivery.
-
 ## The sources that sustain the stage
 
 | Resource | Why it is here | When not to read it |
@@ -84,8 +81,8 @@ This selection covers the fundamentals and the general criteria. It is no use fo
 ## Continue
 
 - Previous: [Exercise — analysis of three processes of your own](practica.en.md)
-- Stage index: [Stage 0 — Fundamentals](README.md)
-- Next stage: Stage 1 (Professional use, in preparation)
+- Stage index: [Stage 0 — Fundamentals](README.en.md)
+- Next stage: [Stage 1 — Professional use](../etapa-1-uso-profesional/README.en.md)
 - Thematic index: [`../../INDEX.md`](../../INDEX.md)
 
 ---

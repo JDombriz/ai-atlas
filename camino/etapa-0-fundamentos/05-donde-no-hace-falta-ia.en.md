@@ -67,7 +67,7 @@ flowchart TD
 ```
 
 > [!NOTE]
-> It is worth accompanying the route with an elementary calculation, made with one's own numbers and not estimated: how much it costs to build it, how much to evaluate it, how much each use, how much to review the errors it makes and how much the process costs today as it stands. That calculation is developed in Stage 1 (Professional use, in preparation). Here a rule is enough: a figure without an origin is no use for deciding.
+> It is worth accompanying the route with an elementary calculation, made with one's own numbers and not estimated: how much it costs to build it, how much to evaluate it, how much each use, how much to review the errors it makes and how much the process costs today as it stands. That calculation is developed in [Stage 1 — Professional use](../etapa-1-uso-profesional/README.en.md). Here a rule is enough: a figure without an origin is no use for deciding.
 
 ## What forced agentification costs
 

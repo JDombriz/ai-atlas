@@ -19,6 +19,13 @@ The errors of today are explained by decisions that were made sixty years ago. A
 
 This account proceeds by consequences: what changed in practice after each milestone and what ceased to be necessary. The winters count as much as the summers. The second half of the story — from 2012 to today — is on the [next page](03-historia-desde-2012.en.md).
 
+```mermaid
+flowchart LR
+  E1["1950–1969<br/>Foundations & perceptron"] --> E2["1972–1985<br/>Expert systems<br/>& winters"]
+  E2 --> E3["1986–1998<br/>Backprop, data<br/>& LeNet"]
+  E3 --> E4["2012<br/>ImageNet + GPUs<br/>(the break)"]
+```
+
 ## 1950 · Turing turns an impossible question into a test
 
 In *Computing Machinery and Intelligence*, Turing replaces "can a machine think?" with a game: an interrogator converses in writing with two interlocutors and has to distinguish which of them is the machine. He does not propose a machine — he builds nothing — but an observable criterion and an orderly discussion of the objections that would be raised against it.
@@ -84,12 +91,6 @@ Rumelhart, Hinton and Williams publish the method for adjusting the weights of n
 
 **What changed.** The obstacle of 1969 disappears. Multilayer networks return to research on a sound footing, though without enough data or computation to compete with symbolic systems on real problems.
 
-## 1998 · Convolutional networks and a solved task
-
-The LeNet family recognises handwritten digits with an architecture that exploits the structure of the image — convolutions and downsampling — instead of treating each pixel separately. It came to be used in automatic cheque reading in the United States.
-
-**What changed.** It is demonstrated that certain perception problems are solved better by learning from data than by writing rules. The method, however, does not scale with the volume of data and computation available then. The same architecture, with twenty years more data and with graphics processors, would be the one that won in 2012.
-
 ## 1993 · Statistical translation: data beats rules
 
 IBM's translation models estimate, from parallel corpora, the probability that a sentence in one language corresponds to another. Without hand-written grammars and without explicit linguistic knowledge, they outperform rule-based systems.
@@ -101,6 +102,12 @@ IBM's translation models estimate, from parallel corpora, the probability that a
 IBM's system beats Garry Kasparov by evaluating positions with a function written by experts and exploring millions of moves per second. There is no learning involved.
 
 **What changed.** The victory showed the value of specific design and massive computation, and also its limit: the result did not transfer to any other problem. That pattern — spectacular milestone, zero transfer — repeats every decade, and it is worth remembering every time a new one appears.
+
+## 1998 · Convolutional networks and a solved task
+
+The LeNet family recognises handwritten digits with an architecture that exploits the structure of the image — convolutions and downsampling — instead of treating each pixel separately. It came to be used in automatic cheque reading in the United States.
+
+**What changed.** It is demonstrated that certain perception problems are solved better by learning from data than by writing rules. The method, however, does not scale with the volume of data and computation available then. The same architecture, with twenty years more data and with graphics processors, would be the one that won in 2012.
 
 ## 2012 · ImageNet, graphics cards and the cut
 

@@ -19,6 +19,13 @@ Los errores de hoy se explican por decisiones que se tomaron hace sesenta años.
 
 Este relato va por consecuencias: qué cambió en la práctica después de cada hito y qué dejó de ser necesario. Los inviernos cuentan tanto como los veranos. La segunda mitad de la historia —de 2012 a hoy— está en la [página siguiente](03-historia-desde-2012.md).
 
+```mermaid
+flowchart LR
+  E1["1950–1969<br/>Fundación y perceptrón"] --> E2["1972–1985<br/>Sistemas expertos<br/>e inviernos"]
+  E2 --> E3["1986–1998<br/>Retropropagación,<br/>datos y LeNet"]
+  E3 --> E4["2012<br/>ImageNet + GPUs<br/>(el corte)"]
+```
+
 ## 1950 · Turing convierte una pregunta imposible en una prueba
 
 En *Computing Machinery and Intelligence*, Turing sustituye «¿puede pensar una máquina?» por un juego: un interrogador conversa por escrito con dos interlocutores y tiene que distinguir cuál es la máquina. No propone una máquina —no construye nada—, sino un criterio observable y una discusión ordenada de las objeciones que se le irían haciendo.
@@ -84,12 +91,6 @@ Rumelhart, Hinton y Williams publican el método para ajustar los pesos de redes
 
 **Qué cambió.** El obstáculo de 1969 desaparece. Las redes multicapa vuelven a la investigación con fundamento, aunque sin datos ni computación suficientes para competir con los sistemas simbólicos en problemas reales.
 
-## 1998 · Las redes convolucionales y una tarea resuelta
-
-La familia LeNet reconoce dígitos manuscritos con una arquitectura que aprovecha la estructura de la imagen —convoluciones y reducción de resolución— en lugar de tratar cada píxel por separado. Llegó a usarse en la lectura automática de cheques en Estados Unidos.
-
-**Qué cambió.** Queda demostrado que ciertos problemas de percepción se resuelven mejor aprendiendo de los datos que escribiendo reglas. El método, sin embargo, no escala con el volumen de datos y de computación disponible entonces. La misma arquitectura, con veinte años más de datos y con procesadores gráficos, sería la que ganó en 2012.
-
 ## 1993 · La traducción estadística: los datos ganan a las reglas
 
 Los modelos de traducción de IBM estiman, a partir de corpus paralelos, la probabilidad de que una frase en un idioma corresponda a otra. Sin gramáticas escritas a mano y sin conocimiento lingüístico explícito, superan a los sistemas de reglas.
@@ -101,6 +102,12 @@ Los modelos de traducción de IBM estiman, a partir de corpus paralelos, la prob
 El sistema de IBM gana a Garri Kaspárov evaluando posiciones con una función escrita por expertos y explorando millones de jugadas por segundo. No hay aprendizaje en juego.
 
 **Qué cambió.** La victoria mostró el valor del diseño específico y de la computación masiva, y también su límite: el resultado no se transfirió a ningún otro problema. Ese patrón —hito espectacular, transferencia nula— se repite en cada década, y conviene recordarlo cada vez que aparece uno nuevo.
+
+## 1998 · Las redes convolucionales y una tarea resuelta
+
+La familia LeNet reconoce dígitos manuscritos con una arquitectura que aprovecha la estructura de la imagen —convoluciones y reducción de resolución— en lugar de tratar cada píxel por separado. Llegó a usarse en la lectura automática de cheques en Estados Unidos.
+
+**Qué cambió.** Queda demostrado que ciertos problemas de percepción se resuelven mejor aprendiendo de los datos que escribiendo reglas. El método, sin embargo, no escala con el volumen de datos y de computación disponible entonces. La misma arquitectura, con veinte años más de datos y con procesadores gráficos, sería la que ganó en 2012.
 
 ## 2012 · ImageNet, las tarjetas gráficas y el corte
 

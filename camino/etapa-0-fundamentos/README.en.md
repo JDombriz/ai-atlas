@@ -51,7 +51,7 @@ Submit a written analysis of three processes of your own, saying in which of the
 
 ## Resources
 
-[`recursos.en.md`](recursos.en.md) — the sources that support what the stage claims, the readings on judgement, and the available evidence about the craft, each with the reason it is there and the case in which it is not worth reading. The normalised catalogue cards arrive in the next delivery.
+[`recursos.en.md`](recursos.en.md) — the sources that support what the stage claims, the readings on judgement, and the available evidence about the craft, each with the reason it is there, the case in which it is not worth reading, and the link to its catalogue card.
 
 ## Notes on the stage
 
@@ -59,14 +59,11 @@ Submit a written analysis of three processes of your own, saying in which of the
 - **No heroics.** History is told through its technical and economic consequences, not through its protagonists: the AI winters explain as much as the summers.
 - **The 2012 break** is not a matter of pagination convenience: it separates two different ways of working, the one that writes knowledge down and the one that learns it from data.
 - **What cannot be supported is not asserted.** Page 3 states expressly that there are no consolidated public figures on productivity, and page 2 warns that the savings attributed to 1980s expert systems come from testimony, not from auditable accounts.
-- 2026-10-10: the stage was created as a draft with the list of pages.
-- 2026-10-10: the six pages, the exercise and the resources were drafted, with their references checked, for human review.
-- 2026-10-10: **reviewed and approved by the author; Stage 0 published** with release v0.1. The English text is published with this same delivery.
 
 ## Continue
 
 - Previous stage: none. It is preceded by the [starting point of the path](../00-punto-de-partida.en.md), which sets what is taken for granted and where to cover it.
-- Next stage: Stage 1 (Professional use, in preparation)
+- Next stage: [Stage 1 — Professional use](../etapa-1-uso-profesional/README.en.md)
 
 ---
 

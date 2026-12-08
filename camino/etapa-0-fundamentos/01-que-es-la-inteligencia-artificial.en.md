@@ -176,7 +176,7 @@ Then he taped the paper to the tool trolley with masking tape, switched off the 
 - Previous: [Starting Point](../00-punto-de-partida.en.md)
 - Next: [From Turing to AlexNet: the history up to 2012](02-historia-hasta-2012.en.md)
 - For deciding when a problem needs none of this: [Where Artificial Intelligence Is Not Needed](05-donde-no-hace-falta-ia.en.md)
-- For what comes next —choosing a model, designing stateful flows, operating in production—: stages 1 to 4 of the path, in preparation
+- For what comes next —choosing a model, designing stateful flows, operating in production—: [Stage 1 — Professional use](../etapa-1-uso-profesional/README.en.md) and stages 2 to 4 of the path
 - Stage index: [Stage 0 — Foundations](README.en.md)
 - Subject index: [`../../INDEX.md`](../../INDEX.md)
 

@@ -21,9 +21,6 @@ Ninguno de estos recursos es obligatorio para cerrar la etapa: el criterio de sa
 
 Cada entrada lleva la razón por la que está y el caso en el que no conviene leerla. Eso último es tan útil como lo primero: hay documentos admirables que en esta etapa hacen perder el tiempo.
 
-> [!NOTE]
-> **Nota de entrega (22 de octubre de 2026).** Ya están en el catálogo las doce fichas semilla: las ocho fuentes de «Las fuentes que sostienen la etapa» y las cuatro de «Evidencia sobre el oficio». El título de cada una enlaza a su ficha, y el enlace a la fuente se conserva al lado. Las seis lecturas de criterio se incorporan en una entrega posterior.
-
 ## Las fuentes que sostienen la etapa
 
 | Recurso | Por qué está aquí | Cuándo no leerlo |
@@ -57,7 +54,7 @@ Cada entrada lleva la razón por la que está y el caso en el que no conviene le
 | [*SWE-bench*](../../catalogo/investigacion/swe-bench-2023.md) — 2023 ([arXiv](https://arxiv.org/abs/2310.06770)) | Cómo se evalúa hoy una capacidad real: incidencias de repositorios con sus propias pruebas | Mide resolución de incidencias, no la utilidad ni el coste dentro de un equipo |
 | [Investigación de DORA](../../catalogo/investigacion/dora-research.md) — Google Cloud ([sitio](https://dora.dev/research/)) | Una visión de conjunto sobre prácticas y rendimiento de equipos, por encuesta anual | Son encuestas, no experimentos: sirven para situar tendencias |
 
-## Si le falta el oficio
+## Si te falta el oficio
 
 Los recursos para cubrir lo que se da por sabido —Python, Git, terminal, JavaScript— están en el [punto de partida](../00-punto-de-partida.md), con su dedicación orientativa. No forman parte de esta etapa y no se revisan aquí.
 
@@ -85,7 +82,7 @@ Esta selección cubre los fundamentos y el criterio general. No sirve para elegi
 
 - Anterior: [Práctica — análisis de tres procesos propios](practica.md)
 - Índice de la etapa: [Etapa 0 — Fundamentos](README.md)
-- Etapa siguiente: Etapa 1 (Uso profesional, en preparación)
+- Etapa siguiente: [Etapa 1 — Uso profesional](../etapa-1-uso-profesional/README.md)
 - Índice temático: [`../../INDEX.md`](../../INDEX.md)
 
 ---

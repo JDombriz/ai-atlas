@@ -17,6 +17,13 @@ traduccion_de: 2026-10-10
 
 From 2012 onwards the vocabulary fills up with words that are used without defining them: deep learning, transformer, pretraining, preference tuning, multimodal, reasoning model, agent. This stretch places each one in its moment and explains what made it possible for things to be done differently. It is, too, the part of the history that ages fastest, and that is why it carries a review date in the header. What came before 2012 no longer moves; what has happened in the last three years does.
 
+```mermaid
+flowchart LR
+  T1["2014–2017<br/>Attention, ResNet<br/>& Transformer"] --> T2["2018–2020<br/>Pretraining &<br/>in-context learning"]
+  T2 --> T3["2021–2023<br/>Multimodal, RLHF<br/>& open weights"]
+  T3 --> T4["2024+<br/>Reasoning, MCP<br/>& agents"]
+```
+
 ## 2014 · Sequences stop having a fixed length
 
 Two papers from the same year make it possible to translate a sequence of any length into another: the encoder–decoder architecture, and a few months later the attention mechanism, which lets the decoder look at each part of the input. In parallel, generative adversarial networks frame generative learning as a competition between two networks.
