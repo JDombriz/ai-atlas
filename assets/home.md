@@ -124,9 +124,11 @@ flowchart LR
 </div>
 <div class="atlas-author__body" markdown>
 
-**Hola, soy Pepe** (José Domingo Dombriz). Llevo más de quince años trabajando entre tecnología y negocio: desde el desarrollo de software y la dirección de proyectos hasta la coordinación y gerencia de áreas de IT, la automatización de procesos y la preventa tecnológica en transformación digital e IA.
+**Hola, soy Pepe** (José Domingo Dombriz). Llevo más de quince años trabajando en la intersección entre tecnología y negocio: empecé en el desarrollo *full-stack*, pasé por la dirección de proyectos y por la coordinación y gerencia del departamento de desarrollo de software y automatización, y hoy me centro en preventa tecnológica, desarrollo de negocio y transformación digital con IA.
 
-Escribo este atlas para ordenar lo que de verdad funciona —y lo que no— lejos del ruido comercial. Uso herramientas de IA para investigar fuentes, comprobar enlaces y mantener índices, pero el criterio, la revisión y la firma de cada página son míos.
+Mi trabajo consiste en unir tres planos que suelen ir por separado: bajar a arquitectura, código y pruebas de concepto cuando hace falta; cualificar necesidades, estimar costes y retornos con números; y cuidar la trazabilidad, la gobernanza y la viabilidad operativa antes de comprometer un proyecto.
+
+Escribo este atlas para ordenar lo que de verdad funciona cuando se pasa de la demostración a la operación diaria, combinando experiencia con equipos y clientes con lo que construyo y pruebo por mi cuenta (software a medida, automatización y modelos en nube y en local). Uso herramientas de IA para investigar fuentes, comprobar enlaces y mantener índices, pero el criterio, la revisión y la firma de cada página son míos.
 
 [:octicons-arrow-right-24: Conectar en LinkedIn](https://www.linkedin.com/in/jos%C3%A9-domingo-dombriz-rodr%C3%ADguez-04b85a170/) · [:octicons-arrow-right-24: Repositorio en GitHub](https://github.com/JDombriz/ai-atlas)
 
