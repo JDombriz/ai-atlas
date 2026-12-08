@@ -10,7 +10,6 @@ Reorientación del proyecto a entregas por hitos, publicación de la web estáti
 
 - **Sitio web estático en GitHub Pages (MkDocs Material):** configuración en `mkdocs.yml`, portada *landing* con *hero* y tarjetas (`assets/home.md`), logotipo SVG y favicon propios (`assets/logo.svg`, `assets/favicon.svg`), paleta Sunset en `assets/extra.css`, tipografía `Inter` + `JetBrains Mono`, `requirements-docs.txt`, `scripts/prepare_site.py` y despliegue automático en `.github/workflows/pages.yml` con soporte nativo para Mermaid y alertas de GitHub (`github-callouts`).
 - **Diagramas Mermaid en Etapa 1 y receta (ES y EN):** árbol de selección de modelo (`01`), estructura prefijo fijo vs. variable (`02`), ventana de contexto y zona de dilución (`03`) y flujo del banco de diez casos (`recetas/banco-de-diez-casos.md`).
-- **Planificación y relevo:** `docs/PLAN-REORIENTACION.md` y `docs/HANDOFF.md`.
 
 ### Cambiado
 
@@ -18,7 +17,7 @@ Reorientación del proyecto a entregas por hitos, publicación de la web estáti
 - **Cambio de cadencia en [`ROADMAP.md`](ROADMAP.md), [`README.md`](README.md) y [`CONTRIBUTING.md`](CONTRIBUTING.md):** se sustituye el calendario semanal fijo por entregas por hitos completos y se actualiza el apartado «Autoría» con el perfil profesional del autor.
 - **Tono unificado en `camino/etapa-0-fundamentos/practica.md`:** pasa del tratamiento de *usted* al tuteo, en coherencia con el resto del repositorio.
 - **Catálogo (`catalogo/modelos/gemini-4-argon.md`):** pasa a `estado: en-revision` tras cumplirse el 1 de diciembre de 2026 la fecha anunciada de cambio de tarifa.
-- **Higiene del repositorio y scripts:** `_trabajo/` y `.site_docs/` añadidos a `.gitignore`; `scripts/build_index.py`, `scripts/check_frontmatter.py` y `scripts/check_relative_links.py` excluyen directorios de build y borradores locales.
+- **Higiene del repositorio y scripts:** `.site_docs/` añadido a `.gitignore`; `scripts/build_index.py`, `scripts/check_frontmatter.py` y `scripts/check_relative_links.py` excluyen directorios temporales de compilación.
 
 ## Entrega 1 — jueves 22 de octubre de 2026
 
