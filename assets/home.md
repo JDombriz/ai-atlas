@@ -120,7 +120,7 @@ flowchart LR
 
 <div class="atlas-author" markdown>
 <div class="atlas-author__badge">
-  <img src="assets/logo.svg" alt="AI Atlas">
+  <img src="assets/pepe.jpg" alt="Pepe (José Domingo Dombriz)">
 </div>
 <div class="atlas-author__body" markdown>
 
