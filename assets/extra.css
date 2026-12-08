@@ -1,22 +1,180 @@
-/* Identidad visual de AI Atlas (ver assets/palette.html) */
-:root,
+/* Paleta oficial Sunset de AI Atlas
+ * Deep blue:     #253660 (0%)
+ * Twilight plum: #645181 (34%)
+ * Rose magenta:  #B66E9B (63%)
+ * Coral orange:  #F39871 (85%)
+ * Ember red:     #D95240 (100%)
+ */
+
+:root {
+  --sunset-deep-blue: #253660;
+  --sunset-plum: #645181;
+  --sunset-magenta: #B66E9B;
+  --sunset-coral: #F39871;
+  --sunset-ember: #D95240;
+  --gradient-sunset: linear-gradient(
+    135deg,
+    #253660 0%,
+    #645181 34%,
+    #B66E9B 63%,
+    #F39871 85%,
+    #D95240 100%
+  );
+  --gradient-header: linear-gradient(90deg, #253660 0%, #645181 65%, #8C5C8E 100%);
+}
+
 [data-md-color-scheme="default"] {
-  --md-primary-fg-color: #1F4E79;
-  --md-primary-fg-color--light: #2F62A0;
-  --md-primary-fg-color--dark: #12233A;
-  --md-accent-fg-color: #B45309;
+  --md-primary-fg-color: #253660;
+  --md-primary-fg-color--light: #645181;
+  --md-primary-fg-color--dark: #1A2748;
+  --md-accent-fg-color: #D95240;
+  --md-accent-fg-color--transparent: rgba(217, 82, 64, 0.12);
+  --md-typeset-a-color: #253660;
 }
 
 [data-md-color-scheme="slate"] {
-  --md-primary-fg-color: #1F4E79;
-  --md-primary-fg-color--light: #5B87BC;
-  --md-primary-fg-color--dark: #12233A;
-  --md-accent-fg-color: #D97706;
+  --md-default-bg-color: #141829;
+  --md-default-bg-color--light: #1C2238;
+  --md-default-bg-color--lighter: #252D4A;
+  --md-default-bg-color--lightest: rgba(255, 255, 255, 0.08);
+  --md-primary-fg-color: #253660;
+  --md-primary-fg-color--light: #B66E9B;
+  --md-primary-fg-color--dark: #18223D;
+  --md-accent-fg-color: #F39871;
+  --md-accent-fg-color--transparent: rgba(243, 152, 113, 0.15);
+  --md-typeset-a-color: #F39871;
 }
 
-/* Mantener las bandas SVG limpias y responsivas */
+/* Barra superior y pestañas con degradado Sunset sobrio */
+.md-header {
+  background: var(--gradient-header);
+}
+
+.md-tabs {
+  background: #1D2B4F;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  color: #F39871;
+}
+
+/* Hero de portada estilo Material for MkDocs */
+.atlas-hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  padding: 3.2rem 2.6rem;
+  margin: 0 0 2.4rem 0;
+  color: #FFFFFF;
+  background: var(--gradient-sunset);
+  box-shadow: 0 18px 40px rgba(37, 54, 96, 0.22);
+}
+
+.atlas-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("banner-fondo.jpg") right center / cover no-repeat;
+  opacity: 0.16;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.atlas-hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 44rem;
+}
+
+.atlas-hero__kicker {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #FFE4D6;
+  background: rgba(20, 24, 41, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  padding: 0.28rem 0.85rem;
+  margin-bottom: 1.1rem;
+}
+
+.atlas-hero h1 {
+  color: #FFFFFF !important;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.9rem 0 !important;
+}
+
+.atlas-hero p {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1.08rem;
+  line-height: 1.6;
+  margin: 0 0 1.6rem 0;
+}
+
+.atlas-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.atlas-hero .md-button {
+  border-radius: 0.5rem;
+  font-weight: 600;
+  padding: 0.65rem 1.3rem;
+}
+
+.atlas-hero .md-button--primary {
+  background-color: #FFFFFF;
+  border-color: #FFFFFF;
+  color: #253660;
+}
+
+.atlas-hero .md-button--primary:hover {
+  background-color: #FFF1EB;
+  border-color: #FFF1EB;
+  color: #D95240;
+}
+
+.atlas-hero .md-button--ghost {
+  background-color: rgba(20, 24, 41, 0.28);
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #FFFFFF;
+}
+
+.atlas-hero .md-button--ghost:hover {
+  background-color: rgba(20, 24, 41, 0.48);
+  border-color: #FFFFFF;
+  color: #FFFFFF;
+}
+
+/* Tarjetas grid cards más nítidas */
+.md-typeset .grid.cards > ul > li {
+  border-radius: 0.75rem;
+  transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-2px);
+  border-color: var(--sunset-magenta);
+  box-shadow: 0 10px 24px rgba(37, 54, 96, 0.12);
+}
+
+/* Bandas SVG responsivas en páginas interiores */
 .md-typeset img[src*="bandas/"] {
   max-width: 100%;
   height: auto;
   margin-bottom: 0.75rem;
+}
+
+@media screen and (max-width: 45em) {
+  .atlas-hero {
+    padding: 2.2rem 1.4rem;
+  }
 }
