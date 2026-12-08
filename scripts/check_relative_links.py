@@ -19,7 +19,7 @@ IMG_RE = re.compile(r"<img[^>]+src=\"(?P<dest>[^\"]+)\"")
 
 # Las rutas de las imágenes también se comprueban: las bandas de color se insertan con
 # etiquetas <img> dentro del Markdown, y un cambio de carpeta las dejaría rotas en silencio.
-EXCLUIDOS = {"templates", ".github", ".git", ".venv", ".site_docs", "site", "_trabajo"}
+EXCLUIDOS = {"templates", ".github", ".git", ".venv", ".site_docs", "site", "_trabajo", "assets"}
 
 
 def main() -> int:

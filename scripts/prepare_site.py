@@ -41,6 +41,7 @@ ASSETS_EXCLUIDOS = {
     "banner.html",
     "palette.html",
     "prompt-banner.md",
+    "home.md",
 }
 
 
@@ -55,6 +56,10 @@ def main() -> int:
         origen = raiz / nombre
         if origen.exists():
             shutil.copy2(origen, destino / nombre)
+
+    portada = raiz / "assets" / "home.md"
+    if portada.exists():
+        shutil.copy2(portada, destino / "README.md")
 
     for carpeta in DIRECTORIOS:
         origen = raiz / carpeta
