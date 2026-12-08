@@ -29,11 +29,14 @@ Las reglas completas están en AGENTS.md.
 
 **Documentación sobre inteligencia artificial con un camino de cero a nivel profesional.**
 
+[![web](https://img.shields.io/badge/leer%20en%20la%20web-jdombriz.github.io%2Fai--atlas-B45309?style=flat-square)](https://jdombriz.github.io/ai-atlas/)
 ![estado](https://img.shields.io/badge/estado-v0.1%20%2B%20Entrega%201%20publicadas-1F4E79?style=flat-square)
 ![entregas](https://img.shields.io/badge/entregas-por%20hitos-1F4E79?style=flat-square)
 ![licencia](https://img.shields.io/badge/licencia-MIT%20%2B%20CC%20BY%204.0-1F4E79?style=flat-square)
 
-> **Actualización de cadencia (8 de diciembre de 2026):** tras publicar la Release v0.1 (Etapa 0 completa) y la Entrega 1 (20 fichas, receta del banco de diez casos y páginas 1–3 de la Etapa 1), paso de un calendario semanal rígido a **entregas por hitos completos**. El siguiente paso es publicar el atlas como sitio web estático, añadir diagramas y código ejecutable a la Etapa 1, y abrir la sección de decisiones de arquitectura. El detalle está en [`ROADMAP.md`](ROADMAP.md).
+> **Versión web recomendada:** lee este atlas con navegación lateral, buscador, modo oscuro y diagramas en **[jdombriz.github.io/ai-atlas](https://jdombriz.github.io/ai-atlas/)**.
+>
+> **Actualización de cadencia (8 de diciembre de 2026):** tras publicar la Release v0.1 (Etapa 0 completa) y la Entrega 1 (20 fichas, receta del banco de diez casos y páginas 1–3 de la Etapa 1), paso de un calendario semanal rígido a **entregas por hitos completos**. El detalle está en [`ROADMAP.md`](ROADMAP.md).
 
 ## Qué es
 
@@ -88,7 +91,7 @@ Por [`camino/00-punto-de-partida.md`](camino/00-punto-de-partida.md) —para com
 |:--|:--|:--|
 | **Release v0.1** (10 oct 2026) | Etapa 0 completa: documentación, práctica y recursos | *Publicada* |
 | **Entrega 1** (22 oct 2026) | 12 fichas semilla, 8 fichas de modelos, receta del banco de diez casos y Etapa 1 (páginas 1–3) | *Publicada* |
-| **Sitio web y capa visual** | Publicación en GitHub Pages (MkDocs Material) y diagramas en Etapa 1 y recetas | *En curso* |
+| **Sitio web y capa visual** | Publicación en GitHub Pages (MkDocs Material) y diagramas en Etapa 1 y recetas | *Publicada* |
 | **Release v0.2** | Cierre de la Etapa 1 (páginas 4–5, práctica) y script ejecutable del banco de diez casos | *Planificada* |
 | **Release v0.3** | Primeras decisiones de arquitectura (`referencia/decisiones/`) y arranque de la Etapa 2 | *Planificada* |
 

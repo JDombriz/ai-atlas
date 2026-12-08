@@ -10,8 +10,8 @@
 **AI Atlas** (`https://github.com/JDombriz/ai-atlas`, público, rama `main`) es un repositorio de documentación sobre inteligencia artificial en español (canónico) con traducción simultánea al inglés (`*.en.md`), organizado en seis etapas (`camino/`), catálogo de recursos (`catalogo/`), recetas (`recetas/`) y referencia (`referencia/`).
 
 ### Estado verificado (2026-12-08)
-- **Git local vs. remoto:** `origin/main` en `80a2a21` (Hito 1 fusionado mediante PR #1). Hito 2 preparado en local pendiente de revisión/publicación.
-- **Cambios locales sin commitear (Hito 2):** `mkdocs.yml`, `assets/extra.css`, `requirements-docs.txt`, `scripts/prepare_site.py`, `.github/workflows/pages.yml`, diagramas Mermaid (ES/EN) en páginas 1–3 de Etapa 1 y `recetas/banco-de-diez-casos.md`, blindaje de scripts frente a `.site_docs`/`.venv`/`site`, y actualización de `ROADMAP.md`, `CHANGELOG.md` y `docs/HANDOFF.md`.
+- **Git local vs. remoto:** `origin/main` con Hito 1 (PR #1) y Hito 2 (PR #2) publicados.
+- **Sitio web en producción:** `https://jdombriz.github.io/ai-atlas/` (GitHub Pages en modo GitHub Actions, desplegado por `.github/workflows/pages.yml`, enlazado desde el *About* y el `README.md` del repositorio).
 - **Releases en GitHub:** `v0.1` (Etapa 0 completa, 10-oct-2026). Entrega 1 publicada sin release el 22-oct-2026.
 - **Contenido publicado:**
   - Etapa 0 completa (`publicada`, 6 páginas + índice + práctica + recursos + `00-punto-de-partida.md`, en ES/EN).
@@ -19,8 +19,7 @@
   - Catálogo: 20 fichas activas (12 en `investigacion/`, 8 en `modelos/`). Otras 5 categorías vacías.
   - Recetas: 1 (`recetas/banco-de-diez-casos.md` en `borrador`, con `.en.md`).
   - Referencia (`comparativas/` y `decisiones/`): vacías.
-- **GitHub Actions:** workflows [index.yml](../.github/workflows/index.yml) y [verificar-enlaces.yml](../.github/workflows/verificar-enlaces.yml) en verde (`✓` en las últimas ejecuciones semanales; 0 issues abiertos).
-- **Pendiente manual en GitHub:** `usesCustomOpenGraphImage: false` (falta subir `assets/social-preview.jpg` en *Settings → Social preview*).
+- **GitHub Actions:** workflows [index.yml](../.github/workflows/index.yml), [verificar-enlaces.yml](../.github/workflows/verificar-enlaces.yml) y [pages.yml](../.github/workflows/pages.yml) en verde.
 
 ---
 
@@ -73,8 +72,7 @@ python3 scripts/prepare_site.py && NO_MKDOCS_2_WARNING=1 .venv/bin/mkdocs build 
 
 ## 6. Próximos pasos para la siguiente sesión
 
-1. **Publicar Hito 2** (crear rama/PR y fusionar en `main`) y activar **GitHub Pages → Source: GitHub Actions** en *Settings → Pages* del repositorio (además de subir `assets/social-preview.jpg` en *Settings → Social preview*).
-2. **Ejecutar Hito 3 (`Release v0.2`):**
+1. **Ejecutar Hito 3 (`Release v0.2`):**
    - Redactar páginas 4 (*coste de un uso repetido*) y 5 (*límites*) + práctica de cierre de la Etapa 1 (ES y EN).
    - Añadir script ejecutable en Python y plantilla copiable (CSV/Markdown) a `recetas/banco-de-diez-casos.md`.
-3. **Ejecutar Hito 4 (`v0.3+`):** abrir `referencia/decisiones/` con las 5 ADRs de criterio técnico-negocio y avanzar Etapa 2.
+2. **Ejecutar Hito 4 (`v0.3+`):** abrir `referencia/decisiones/` con las 5 ADRs de criterio técnico-negocio y avanzar Etapa 2.
