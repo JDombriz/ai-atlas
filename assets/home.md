@@ -124,7 +124,7 @@ flowchart LR
 </div>
 <div class="atlas-author__body" markdown>
 
-**Hola, soy Pepe** (José Domingo Dombriz). Llevo más de quince años trabajando entre tecnología y negocio: desarrollo de software, dirección de proyectos, automatización de procesos y preventa tecnológica en transformación digital e IA.
+**Hola, soy Pepe** (José Domingo Dombriz). Llevo más de quince años trabajando entre tecnología y negocio: desde el desarrollo de software y la dirección de proyectos hasta la coordinación y gerencia de áreas de IT, la automatización de procesos y la preventa tecnológica en transformación digital e IA.
 
 Escribo este atlas para ordenar lo que de verdad funciona —y lo que no— lejos del ruido comercial. Uso herramientas de IA para investigar fuentes, comprobar enlaces y mantener índices, pero el criterio, la revisión y la firma de cada página son míos.
 

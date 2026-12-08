@@ -121,7 +121,7 @@ Los detalles, en [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md).
 
 ## Autoría
 
-Me llamo **Pepe** (José Domingo Dombriz). Llevo más de quince años trabajando en la intersección entre tecnología y negocio: desarrollo de software, dirección de proyectos, automatización de procesos y preventa tecnológica en transformación digital e IA. Puedes ver mi trayectoria profesional en [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-domingo-dombriz-rodr%C3%ADguez-04b85a170/).
+Me llamo **Pepe** (José Domingo Dombriz). Llevo más de quince años trabajando en la intersección entre tecnología y negocio: desde el desarrollo de software y la dirección de proyectos hasta la coordinación y gerencia de áreas de IT, la automatización de procesos y la preventa tecnológica en transformación digital e IA. Puedes ver mi trayectoria profesional en [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-domingo-dombriz-rodr%C3%ADguez-04b85a170/).
 
 La idea, el enfoque y el criterio de este atlas son míos: qué entra, en qué orden y con qué tono. El texto pasa por mi mano —hay secciones reescritas, otras corregidas línea a línea y otras descartadas— y no publico una página sin haberla leído y aprobado.
 
