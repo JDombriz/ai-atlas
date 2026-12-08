@@ -51,6 +51,13 @@ Lo que se queda fuera sin remordimiento: las cortesías, las respuestas del mode
 
 Un prefijo idéntico en cada llamada se puede cachear y se cobra a una fracción —entre el 5 % y el 10 % de la entrada en los modelos de OpenAI—. Eso impone una disciplina que además mejora el resultado: **papel, reglas y formato primero; documento y pregunta después**. La parte que cambia, al final, donde el modelo la tiene más cerca.
 
+```mermaid
+flowchart LR
+  P1["1. Instrucción y reglas<br/>(fijo · alta atención · cacheable)"] --> P2["2. Decisiones vigentes<br/>(resumen corto de 2 líneas)"]
+  P2 --> P3["Zona media larga<br/>(riesgo de dilución:<br/>evitar historial sobrante)"]
+  P3 --> P4["3. Datos del caso<br/>y pregunta actual<br/>(variable · alta atención)"]
+```
+
 ## Documentos largos: cuatro maneras, y lo que cuesta cada una
 
 - **Pegarlo entero**, si cabe en la ventana. Es lo más simple y lo más caro por llamada; tiene sentido si el documento se lee una vez.

@@ -23,6 +23,13 @@ traduccion_de: 2026-10-22
 
 ## Steps
 
+```mermaid
+flowchart LR
+  C["1. Gather 10 real cases<br/>+ expected answers"] --> I["2. Freeze instruction<br/>and binary rule"]
+  I --> M["3. Test models<br/>cheapest to dearest"]
+  M --> T["4. Table: hits,<br/>latency and cost / 1,000"]
+```
+
 1. **Collect ten real cases, not invented ones.** Take them from the real queue, preferably the dull ones and the ones that caused trouble. A bench of easy cases measures what was already known.
 2. **Write the correct answer for each one, by hand, before testing anything.** Whoever knows the task writes it; if there is argument over which answer is right, that case does not go into the bench yet. This is the step almost nobody takes, and it is the one that turns the exercise into a test.
 3. **Fix the acceptance criterion per case, binary.** Right or wrong, not a score out of ten: with three models and ten cases, halfway marks only produce argument. If a case admits two valid answers, note which ones.

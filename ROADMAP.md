@@ -10,8 +10,8 @@ Los estados posibles de un hito son: `planificado`, `en curso`, `en revisión`, 
 
 | Hito | Contenido | Estado |
 |:--|:--|:--|
-| **Hito 1 — Higiene y reposicionamiento** | Cambio a entregas por hitos, limpieza de `.gitignore`, revisión de tarifas caducadas, unificación de tono en Etapa 0 y actualización de autoría profesional | `en revisión` |
-| **Hito 2 — Sitio web y capa visual** | Publicación automática en GitHub Pages con **MkDocs Material** (buscador, navegación lateral, Mermaid nativo y ES/EN) + diagramas en Etapa 1 y en la receta | `planificado` |
+| **Hito 1 — Higiene y reposicionamiento** | Cambio a entregas por hitos, limpieza de `.gitignore`, revisión de tarifas caducadas, unificación de tono en Etapa 0 y actualización de autoría profesional | `publicado` |
+| **Hito 2 — Sitio web y capa visual** | Publicación automática en GitHub Pages con **MkDocs Material** (buscador, navegación lateral, Mermaid nativo y ES/EN) + diagramas en Etapa 1 y en la receta | `en revisión` |
 | **Release v0.2 — Cierre de Etapa 1** | Etapa 1, páginas 4 (*coste de un uso repetido*) y 5 (*límites*), práctica de cierre + script ejecutable en Python y plantilla copiable para el banco de diez casos | `planificado` |
 | **Release v0.3 — Decisiones y Etapa 2** | Primeras decisiones de arquitectura en `referencia/decisiones/` (reglas/RPA vs. LLM, RAG vs. contexto largo, cuándo no usar multiagente, ROI real de un piloto, salida de datos) + Etapa 2 (contexto, estado, recuperación y evaluación) | `planificado` |
 | **Release v0.4 — Patrones agénticos** | Etapa 3 (ReAct, herramientas, reflexión, planificación, supervisión humana) y receta de cuándo no usar agentes | `planificado` |

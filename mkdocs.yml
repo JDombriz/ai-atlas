@@ -1,0 +1,116 @@
+site_name: AI Atlas
+site_description: Documentación sobre inteligencia artificial con un camino de cero a nivel profesional, criterio técnico y recursos verificados.
+site_author: Pepe (José Domingo Dombriz)
+site_url: https://jdombriz.github.io/ai-atlas/
+repo_name: JDombriz/ai-atlas
+repo_url: https://github.com/JDombriz/ai-atlas
+edit_uri: ""
+
+docs_dir: .site_docs
+site_dir: site
+
+theme:
+  name: material
+  language: es
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+extra_css:
+  - assets/extra.css
+
+plugins:
+  - search:
+      lang:
+        - es
+        - en
+
+markdown_extensions:
+  - admonition
+  - github-callouts
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Inicio: README.md
+  - El camino:
+      - Punto de partida: camino/00-punto-de-partida.md
+      - Etapa 0 · Fundamentos:
+          - camino/etapa-0-fundamentos/README.md
+          - 1. Qué es la inteligencia artificial: camino/etapa-0-fundamentos/01-que-es-la-inteligencia-artificial.md
+          - 2. Historia hasta 2012: camino/etapa-0-fundamentos/02-historia-hasta-2012.md
+          - 3. Historia desde 2012: camino/etapa-0-fundamentos/03-historia-desde-2012.md
+          - 4. Qué es y qué no es un agente: camino/etapa-0-fundamentos/04-que-es-y-que-no-es-un-agente.md
+          - 5. Dónde no hace falta IA: camino/etapa-0-fundamentos/05-donde-no-hace-falta-ia.md
+          - 6. El oficio en 2026: camino/etapa-0-fundamentos/06-el-oficio-en-2026.md
+          - Práctica de cierre: camino/etapa-0-fundamentos/practica.md
+          - Recursos: camino/etapa-0-fundamentos/recursos.md
+      - Etapa 1 · Uso profesional:
+          - camino/etapa-1-uso-profesional/README.md
+          - 1. Cómo elegir un modelo: camino/etapa-1-uso-profesional/01-como-elegir-un-modelo.md
+          - 2. La instrucción: camino/etapa-1-uso-profesional/02-la-instruccion.md
+          - 3. El contexto: camino/etapa-1-uso-profesional/03-el-contexto.md
+  - Recetas:
+      - Banco de diez casos: recetas/banco-de-diez-casos.md
+  - Catálogo:
+      - Índice de recursos: INDEX.md
+      - Modelos:
+          - Claude Fable 5.1: catalogo/modelos/claude-fable-5-1.md
+          - Claude Opus 5.5: catalogo/modelos/claude-opus-5-5.md
+          - Gemini 4 Argon: catalogo/modelos/gemini-4-argon.md
+          - GPT-6.1 Sol: catalogo/modelos/gpt-6-1-sol.md
+          - GPT-6 Luna: catalogo/modelos/gpt-6-luna.md
+          - Llama 4 Scout: catalogo/modelos/llama-4-scout.md
+          - Ministral 3 3B: catalogo/modelos/ministral-3-3b.md
+          - Mistral Large 3: catalogo/modelos/mistral-large-3.md
+      - Investigación:
+          - Turing (1950): catalogo/investigacion/turing-1950.md
+          - Dartmouth (1955): catalogo/investigacion/dartmouth-1955.md
+          - ALPAC (1966): catalogo/investigacion/alpac-1966.md
+          - Lighthill (1973): catalogo/investigacion/lighthill-1973.md
+          - R1 (1980): catalogo/investigacion/r1-1980.md
+          - MYCIN (1984): catalogo/investigacion/mycin-1984.md
+          - Brown et al. (1993): catalogo/investigacion/brown-1993.md
+          - Brock (2018): catalogo/investigacion/brock-2018.md
+          - Copilot productividad (2023): catalogo/investigacion/copilot-devprod-2023.md
+          - SWE-bench (2023): catalogo/investigacion/swe-bench-2023.md
+          - METR (2025): catalogo/investigacion/metr-2025.md
+          - Investigación de DORA: catalogo/investigacion/dora-research.md
+  - Consulta:
+      - Índice temático: INDEX.md
+      - Glosario: GLOSSARY.md
+      - Hoja de ruta: ROADMAP.md
+      - Historial de cambios: CHANGELOG.md

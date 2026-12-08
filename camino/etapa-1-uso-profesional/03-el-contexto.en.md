@@ -51,6 +51,13 @@ What is left out without remorse: the pleasantries, the model's answers that con
 
 An identical prefix on every call can be cached and is charged at a fraction —between 5 % and 10 % of input on OpenAI's models—. That imposes a discipline which also improves the result: **role, rules and format first; document and question afterwards**. The part that changes, at the end, where the model has it closest.
 
+```mermaid
+flowchart LR
+  P1["1. Instruction and rules<br/>(fixed · high attention · cacheable)"] --> P2["2. Standing decisions<br/>(short 2-line summary)"]
+  P2 --> P3["Long middle zone<br/>(dilution risk:<br/>avoid leftover history)"]
+  P3 --> P4["3. Case data<br/>and current question<br/>(variable · high attention)"]
+```
+
 ## Long documents: four ways, and what each costs
 
 - **Paste it whole**, if it fits in the window. It is the simplest and the most expensive per call; it makes sense if the document is read once.

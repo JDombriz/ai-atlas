@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 CLAVE = re.compile(r"^([A-Za-z_]+):\s+(.*)$")
-EXCLUIR = {".git", "node_modules", "templates", "scripts"}
+EXCLUIR = {".git", "node_modules", "templates", "scripts", ".venv", ".site_docs", "site", "_trabajo"}
 
 
 def main() -> int:

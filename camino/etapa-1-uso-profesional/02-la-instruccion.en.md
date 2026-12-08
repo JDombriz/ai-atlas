@@ -41,6 +41,22 @@ Hence a practical consequence that saves arguments: the instruction **is** the p
 
 Stable things first —the role the model plays, the rules, the format— and at the end what changes on each call: the document, the ticket, the question. For two reasons: attention concentrates on what is read last and, on models that bill for cache, an identical prefix is charged at a fraction. Ordering the instruction with the fixed part in front makes repeated use cheaper without touching the result.
 
+```mermaid
+flowchart LR
+  subgraph Fixed["Fixed prefix (cacheable across calls)"]
+    direction TB
+    C["1. Context and role"] --> T["2. Single task"]
+    T --> F["3. Output format"]
+    F --> E["4. One short example"]
+    E --> K["5. Acceptance criterion<br/>(and what to do when data is missing)"]
+  end
+  subgraph Var["Variable (changes on each call)"]
+    direction TB
+    D["Document or ticket"] --> P["Specific question"]
+  end
+  Fixed --> Var
+```
+
 ## A before and an after
 
 The same task, two requests. The first is the one written in a hurry and the one that produces the useless summary from the beginning.

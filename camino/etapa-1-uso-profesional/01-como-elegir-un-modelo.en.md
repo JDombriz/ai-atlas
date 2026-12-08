@@ -49,6 +49,19 @@ When the answer is yes, or when the model has open weights and runs at home, you
 
 **Fourth: what happens if it fails?** If the failure is expensive, the model cannot be the only filter: human review is needed, and that review has to go into the account. A system that gets 92 % right and needs the remaining 8 % reviewed is cheaper than one that gets 96 % right and costs twice as much per call, almost always.
 
+```mermaid
+flowchart TD
+  S{"Can the data leave<br/>your environment?"}
+  S -- "No" --> L["Open-weights model in-house<br/>or do not use a model"]
+  S -- "Yes" --> D{"Is the task<br/>deterministic?"}
+  D -- "Yes" --> R["Rule or query<br/>(no model)"]
+  D -- "No" --> B["Test the cheapest model first<br/>with 10 real cases"]
+  B --> A{"Does it meet the written<br/>accuracy threshold?"}
+  A -- "Yes" --> F["Chosen: calculate cost<br/>per 1,000 cases and review"]
+  A -- "No" --> U["Move up one model tier<br/>and rerun the same 10 cases"]
+  U --> A
+```
+
 ## What each one costs, in October 2026
 
 Prices per million tokens, verified on each vendor's pages on 2026-10-22. The context column is the window the vendor declares.

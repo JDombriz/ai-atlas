@@ -1,0 +1,22 @@
+/* Identidad visual de AI Atlas (ver assets/palette.html) */
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #1F4E79;
+  --md-primary-fg-color--light: #2F62A0;
+  --md-primary-fg-color--dark: #12233A;
+  --md-accent-fg-color: #B45309;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #1F4E79;
+  --md-primary-fg-color--light: #5B87BC;
+  --md-primary-fg-color--dark: #12233A;
+  --md-accent-fg-color: #D97706;
+}
+
+/* Mantener las bandas SVG limpias y responsivas */
+.md-typeset img[src*="bandas/"] {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 0.75rem;
+}

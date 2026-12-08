@@ -41,6 +41,22 @@ De ahí una consecuencia práctica que ahorra discusiones: la instrucción **es*
 
 Lo estable primero —el papel que hace el modelo, las reglas, el formato— y al final lo que cambia en cada llamada: el documento, la incidencia, la pregunta. Hay dos razones: la atención se concentra en lo último que se lee y, en los modelos que facturan caché, un prefijo idéntico se cobra a una fracción. Ordenar la instrucción con lo fijo delante abarata el uso repetido sin tocar el resultado.
 
+```mermaid
+flowchart LR
+  subgraph Fijo["Prefijo fijo (cacheable en cada llamada)"]
+    direction TB
+    C["1. Contexto y papel"] --> T["2. Tarea única"]
+    T --> F["3. Formato de salida"]
+    F --> E["4. Un ejemplo corto"]
+    E --> K["5. Criterio de aceptación<br/>(y qué hacer si falta un dato)"]
+  end
+  subgraph Var["Variable (cambia en cada llamada)"]
+    direction TB
+    D["Documento o incidencia"] --> P["Pregunta concreta"]
+  end
+  Fijo --> Var
+```
+
 ## Un antes y un después
 
 La misma tarea, dos peticiones. La primera es la que se escribe con prisa y la que produce el resumen inútil del principio.

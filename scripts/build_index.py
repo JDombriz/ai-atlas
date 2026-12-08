@@ -164,7 +164,10 @@ def recoger_glosario(root: Path) -> list[tuple[str, str, str]]:
     """Términos definidos en secciones «## Definiciones» de cualquier página."""
     terminos: dict[str, tuple[str, str]] = {}
     for p in sorted(root.rglob("*.md")):
-        if any(part in {".github", "node_modules", ".git", "templates", "scripts"} for part in p.parts):
+        if any(
+            part in {".github", "node_modules", ".git", "templates", "scripts", ".venv", ".site_docs", "site", "_trabajo", "docs"}
+            for part in p.parts
+        ):
             continue
         if p.name.endswith(".en.md"):
             continue
