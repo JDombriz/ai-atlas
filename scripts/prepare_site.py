@@ -10,8 +10,13 @@ Uso:
 
 from __future__ import annotations
 
+import re
 import shutil
 from pathlib import Path
+
+IMG_BANDA_RE = re.compile(
+    r'<img\s+src="([^"]*assets/bandas/[^"]+)"\s+alt="([^"]*)"[^>]*>'
+)
 
 ARCHIVOS_RAIZ = [
     "README.md",
@@ -70,6 +75,15 @@ def main() -> int:
             destino / carpeta,
             ignore=shutil.ignore_patterns(".gitkeep", *ASSETS_EXCLUIDOS),
         )
+
+    # MkDocs con use_directory_urls reescribe rutas de imágenes en Markdown,
+    # pero no dentro de etiquetas <img> crudas. Convertimos las bandas solo en
+    # la copia temporal para no alterar los archivos originales de GitHub.
+    for md in destino.rglob("*.md"):
+        texto = md.read_text(encoding="utf-8")
+        nuevo = IMG_BANDA_RE.sub(r"![\2](\1)", texto)
+        if nuevo != texto:
+            md.write_text(nuevo, encoding="utf-8")
 
     print(f"Preparado {destino} para MkDocs.")
     return 0

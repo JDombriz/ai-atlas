@@ -168,6 +168,7 @@
 
 /* Bandas SVG responsivas en páginas interiores */
 .md-typeset img[src*="bandas/"] {
+  width: 560px;
   max-width: 100%;
   height: auto;
   margin-bottom: 0.75rem;
