@@ -4,6 +4,8 @@ Tres formas de usar este repositorio: recorrer el **camino** en orden, consultar
 
 ## El camino, en orden
 
+- [Punto de partida](camino/00-punto-de-partida.md) — ¿Qué se da por sabido antes de empezar y dónde cubrirlo si falta? · [English](camino/00-punto-de-partida.en.md)
+
 ### Etapa 0 — [Fundamentos](camino/etapa-0-fundamentos/README.md)
 *publicada* · 6-8 h
 
@@ -29,7 +31,7 @@ Objetivo: Trabajar con modelos como herramienta diaria, con criterio para elegir
 
 ## Por tarea
 
-- [Montar un banco de diez casos antes de elegir modelo](recetas/banco-de-diez-casos.md) — Hay que decidir entre dos o más modelos, o comprobar si el que ya se usa sigue sirviendo
+- [Montar un banco de diez casos antes de elegir modelo](recetas/banco-de-diez-casos.md) — Hay que decidir entre dos o más modelos, o comprobar si el que ya se usa sigue sirviendo · [English](recetas/banco-de-diez-casos.en.md)
 
 ## Por consulta
 
@@ -78,7 +80,7 @@ Objetivo: Trabajar con modelos como herramienta diaria, con criterio para elegir
 
 ---
 
-Fichas activas: 20. Archivadas: 0. Páginas del camino: 13.
+Fichas activas: 19. En revisión: 1. Archivadas: 0. Páginas del camino: 14.
 
 *Índice actualizado el 8 de diciembre de 2026. Se compone a partir del contenido del repositorio: las correcciones van a la página, no aquí.*
 

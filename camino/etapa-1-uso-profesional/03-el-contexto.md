@@ -103,7 +103,7 @@ Lo que hay que llevarse a la conversación nueva es un párrafo: estado actual, 
 ## Definiciones
 
 - **Contexto**: todo el texto que se entrega al modelo en una llamada: instrucción, historial, documentos y pregunta.
-- **Presupuesto de contexto**: el reparto del espacio disponible entre esas partes, con su coste en tokens.
+- **Presupuesto de contexto**: reparto del espacio disponible en la ventana de contexto entre instrucción, historial, documentos y pregunta, con su coste en tokens.
 - **Caché de prompt**: descuento que aplica el proveedor cuando el prefijo de la petición es idéntico al de la anterior.
 - **Recorte**: descarte de los mensajes más antiguos cuando la conversación excede la ventana.
 - **Recuperación**: localizar el fragmento relevante antes de llamar al modelo, en lugar de enviarle todo el documento.
