@@ -29,10 +29,10 @@ Las reglas completas están en AGENTS.md.
 
 **Documentación sobre inteligencia artificial con un camino de cero a nivel profesional.**
 
-[![web](https://img.shields.io/badge/leer%20en%20la%20web-jdombriz.github.io%2Fai--atlas-B45309?style=flat-square)](https://jdombriz.github.io/ai-atlas/)
-![estado](https://img.shields.io/badge/estado-v0.1%20%2B%20Entrega%201%20publicadas-1F4E79?style=flat-square)
-![entregas](https://img.shields.io/badge/entregas-por%20hitos-1F4E79?style=flat-square)
-![licencia](https://img.shields.io/badge/licencia-MIT%20%2B%20CC%20BY%204.0-1F4E79?style=flat-square)
+[![web](https://img.shields.io/badge/leer%20en%20la%20web-jdombriz.github.io%2Fai--atlas-D95240?style=flat-square)](https://jdombriz.github.io/ai-atlas/)
+![estado](https://img.shields.io/badge/estado-v0.1%20%2B%20Entrega%201%20publicadas-253660?style=flat-square)
+![entregas](https://img.shields.io/badge/entregas-por%20hitos-645181?style=flat-square)
+![licencia](https://img.shields.io/badge/licencia-MIT%20%2B%20CC%20BY%204.0-B66E9B?style=flat-square)
 
 > **Versión web recomendada:** lee este atlas con navegación lateral, buscador, modo oscuro y diagramas en **[jdombriz.github.io/ai-atlas](https://jdombriz.github.io/ai-atlas/)**.
 >

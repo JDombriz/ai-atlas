@@ -37,10 +37,21 @@ BANDAS = [
 ]
 
 PLANTILLA = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 34" width="560" height="34" role="img" aria-label="{izq}">
-  <rect x="0" y="0" width="560" height="34" rx="4" fill="#12233A"/>
-  <rect x="0" y="0" width="5" height="34" rx="2.5" fill="{acento}"/>
-  <text x="18" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.6" fill="#B3C9E2">{izq}</text>
-  <text x="544" y="22" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8AAAD0">{der}</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#253660"/>
+      <stop offset="70%" stop-color="#4A3F73"/>
+      <stop offset="100%" stop-color="#645181"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F39871"/>
+      <stop offset="100%" stop-color="{acento}"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="560" height="34" rx="5" fill="url(#bg)"/>
+  <rect x="0" y="0" width="5" height="34" rx="2.5" fill="url(#accent)"/>
+  <text x="18" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.5" fill="#F8FAFC">{izq}</text>
+  <text x="544" y="22" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#F3C4B0">{der}</text>
 </svg>
 """
 
@@ -48,7 +59,7 @@ PLANTILLA = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 34" widt
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--raiz", default=None, help="raíz del repositorio (por defecto, la del script)")
-    ap.add_argument("--paleta", default="#B45309", help="color del filete (ámbar de la paleta por defecto)")
+    ap.add_argument("--paleta", default="#D95240", help="color del filete (Ember red de la paleta Sunset por defecto)")
     args = ap.parse_args()
 
     raiz = Path(args.raiz).resolve() if args.raiz else Path(__file__).resolve().parent.parent
