@@ -6,48 +6,53 @@ hide:
 ---
 
 <div class="atlas-hero" markdown>
+<div class="atlas-hero__grid" markdown>
 <div class="atlas-hero__inner" markdown>
 <span class="atlas-hero__kicker">Guía abierta de IA · Español &amp; English</span>
 
 # AI Atlas
 
-Documentación técnica y criterio práctico sobre inteligencia artificial: un camino de cero a nivel profesional, recetas ejecutables y recursos verificados que dicen siempre **cuándo no conviene usar cada cosa**.
+Menos ruido y más criterio: un camino práctico para entender, evaluar y construir con inteligencia artificial —y saber siempre **cuándo no hace falta usarla**.
 
 <div class="atlas-hero__actions">
   <a class="md-button md-button--primary" href="camino/00-punto-de-partida/">Empezar el camino</a>
-  <a class="md-button md-button--ghost" href="recetas/banco-de-diez-casos/">Ir a recetas</a>
-  <a class="md-button md-button--ghost" href="INDEX/">Ver índice completo</a>
+  <a class="md-button md-button--ghost" href="recetas/banco-de-diez-casos/">Probar una receta</a>
+  <a class="md-button md-button--ghost" href="INDEX/">Ver índice</a>
+</div>
+</div>
+<div class="atlas-hero__media">
+  <img src="assets/hero-atlas.jpg" alt="Brújula y astrolabio cartográfico sobre curvas de nivel en paleta Sunset">
 </div>
 </div>
 </div>
 
-## Tres puertas de entrada
+## ¿Por dónde empiezo?
 
 <div class="grid cards" markdown>
 
--   :material-compass-outline:{ .lg .middle } **El camino (0 → 5)**
+-   :material-compass-outline:{ .lg .middle } **Quiero criterio para decidir dónde usar IA**
 
     ---
 
-    Seis etapas progresivas con criterio de salida verificable y práctica de cierre. Desde fundamentos e historia hasta ingeniería, patrones agénticos y producción.
+    Empieza por la **Etapa 0**: qué es un modelo de verdad, qué lo distingue de una automatización o un agente y ocho condiciones claras para descartar la IA cuando sobra.
 
-    [:octicons-arrow-right-24: Punto de partida](camino/00-punto-de-partida.md)
+    [:octicons-arrow-right-24: Abrir Etapa 0 · Fundamentos](camino/etapa-0-fundamentos/README.md)
 
--   :material-flask-outline:{ .lg .middle } **Recetas por tarea**
-
-    ---
-
-    Procedimientos directos cuando tienes un problema concreto delante: comparar modelos con diez casos reales, fijar instrucciones y medir costes antes de comprometerlos.
-
-    [:octicons-arrow-right-24: Banco de diez casos](recetas/banco-de-diez-casos.md)
-
--   :material-book-open-page-variant-outline:{ .lg .middle } **Catálogo y consulta**
+-   :material-laptop:{ .lg .middle } **Ya uso modelos y quiero hacerlo con números**
 
     ---
 
-    Fichas normalizadas con fecha de verificación, glosario generado automáticamente e índice temático. Cada ficha declara de forma obligatoria cuándo **no** usarla.
+    Salta a la **Etapa 1**: cómo elegir modelo sin dejarte llevar por rankings, cómo estructurar una instrucción que devuelva algo usable y cómo gestionar el presupuesto de contexto.
 
-    [:octicons-arrow-right-24: Índice y catálogo](INDEX.md)
+    [:octicons-arrow-right-24: Abrir Etapa 1 · Uso profesional](camino/etapa-1-uso-profesional/README.md)
+
+-   :material-flask-outline:{ .lg .middle } **Tengo un problema concreto delante hoy**
+
+    ---
+
+    Ve directo a una **receta** o al **catálogo**: procedimientos cortos paso a paso y fichas verificadas con un apartado obligatorio que dice cuándo no usar cada cosa.
+
+    [:octicons-arrow-right-24: Receta: banco de diez casos](recetas/banco-de-diez-casos.md)
 
 </div>
 
@@ -67,27 +72,27 @@ flowchart LR
 
     Distinguir asistente, automatización y sistema agéntico, y defender por escrito dónde no hace falta IA.
 
-    [:octicons-arrow-right-24: Abrir Etapa 0](camino/etapa-0-fundamentos/README.md)
+    [:octicons-arrow-right-24: Entrar en Etapa 0](camino/etapa-0-fundamentos/README.md)
 
 -   :material-numeric-1-circle-outline:{ .lg .middle } **Etapa 1 · Uso profesional** — *En curso*
 
     ---
 
-    Elegir modelo con números, diseñar instrucciones usables y gestionar el presupuesto de contexto.
+    Elegir modelo con pruebas propias, escribir instrucciones reutilizables y controlar el contexto y el coste.
 
-    [:octicons-arrow-right-24: Abrir Etapa 1](camino/etapa-1-uso-profesional/README.md)
+    [:octicons-arrow-right-24: Entrar en Etapa 1](camino/etapa-1-uso-profesional/README.md)
 
 -   :material-numeric-2-circle-outline:{ .lg .middle } **Etapas 2 a 5 · Ingeniería y producción**
 
     ---
 
-    Contexto y estado, patrones agénticos, evaluación, control de gasto y sistemas completos.
+    Contexto y estado, patrones agénticos, evaluación reproducible, control de gasto y decisiones de arquitectura.
 
-    [:octicons-arrow-right-24: Ver hoja de ruta](ROADMAP.md)
+    [:octicons-arrow-right-24: Consultar hoja de ruta](ROADMAP.md)
 
 </div>
 
-## Principios del proyecto
+## Qué hace distinto a este atlas
 
 <div class="grid cards" markdown>
 
@@ -109,12 +114,21 @@ flowchart LR
 
     El español es el texto canónico y cada página publicada incluye su versión hermana en inglés.
 
--   :material-account-tie-outline:{ .lg .middle } **Autoría**
+</div>
 
-    ---
+## Quién escribe esto
 
-    Proyecto de **Pepe** (José Domingo Dombriz): más de quince años entre ingeniería de software, automatización y preventa tecnológica en IA.
+<div class="atlas-author" markdown>
+<div class="atlas-author__badge">
+  <img src="assets/logo.svg" alt="AI Atlas">
+</div>
+<div class="atlas-author__body" markdown>
 
-    [:octicons-arrow-right-24: Perfil en LinkedIn](https://www.linkedin.com/in/jos%C3%A9-domingo-dombriz-rodr%C3%ADguez-04b85a170/)
+**Hola, soy Pepe** (José Domingo Dombriz). Llevo más de quince años trabajando entre tecnología y negocio: desarrollo de software, dirección de proyectos, automatización de procesos y preventa tecnológica en transformación digital e IA.
 
+Escribo este atlas para ordenar lo que de verdad funciona —y lo que no— lejos del ruido comercial. Uso herramientas de IA para investigar fuentes, comprobar enlaces y mantener índices, pero el criterio, la revisión y la firma de cada página son míos.
+
+[:octicons-arrow-right-24: Conectar en LinkedIn](https://www.linkedin.com/in/jos%C3%A9-domingo-dombriz-rodr%C3%ADguez-04b85a170/) · [:octicons-arrow-right-24: Repositorio en GitHub](https://github.com/JDombriz/ai-atlas)
+
+</div>
 </div>

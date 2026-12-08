@@ -60,12 +60,12 @@
   color: #F39871;
 }
 
-/* Hero de portada estilo Material for MkDocs */
+/* Hero de portada estilo Material for MkDocs (dos columnas con ilustración) */
 .atlas-hero {
   position: relative;
   overflow: hidden;
   border-radius: 1rem;
-  padding: 3.2rem 2.6rem;
+  padding: 2.8rem 2.6rem;
   margin: 0 0 2.4rem 0;
   color: #FFFFFF;
   background: var(--gradient-sunset);
@@ -77,15 +77,77 @@
   position: absolute;
   inset: 0;
   background: url("banner-fondo.jpg") right center / cover no-repeat;
-  opacity: 0.16;
+  opacity: 0.14;
   mix-blend-mode: screen;
   pointer-events: none;
 }
 
-.atlas-hero__inner {
+.atlas-hero__grid {
   position: relative;
   z-index: 1;
-  max-width: 44rem;
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 2.4rem;
+  align-items: center;
+}
+
+.atlas-hero__inner {
+  min-width: 0;
+}
+
+.atlas-hero__media {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.atlas-hero__media img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border-radius: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow: 0 20px 44px rgba(20, 24, 41, 0.36);
+  display: block;
+}
+
+/* Bloque humano de autoría en portada */
+.atlas-author {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  padding: 1.5rem 1.7rem;
+  border-radius: 0.9rem;
+  background: linear-gradient(135deg, rgba(37, 54, 96, 0.08), rgba(182, 110, 155, 0.10));
+  border: 1px solid rgba(182, 110, 155, 0.28);
+  margin-top: 1.2rem;
+}
+
+.atlas-author__badge {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--gradient-sunset);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-shadow: 0 8px 20px rgba(37, 54, 96, 0.22);
+}
+
+.atlas-author__badge img {
+  width: 100%;
+  height: 100%;
+  margin: 0 !important;
+}
+
+.atlas-author__body p {
+  margin: 0 0 0.55rem 0;
+}
+
+.atlas-author__body p:last-child {
+  margin-bottom: 0;
 }
 
 .atlas-hero__kicker {
@@ -174,8 +236,19 @@
   margin-bottom: 0.75rem;
 }
 
-@media screen and (max-width: 45em) {
+@media screen and (max-width: 56em) {
   .atlas-hero {
     padding: 2.2rem 1.4rem;
+  }
+  .atlas-hero__grid {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+  .atlas-hero__media img {
+    max-width: 340px;
+  }
+  .atlas-author {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
