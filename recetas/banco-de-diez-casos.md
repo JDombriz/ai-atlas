@@ -21,6 +21,13 @@ estado: borrador
 
 ## Pasos
 
+```mermaid
+flowchart LR
+  C["1. Reunir 10 casos reales<br/>+ respuesta esperada"] --> I["2. Congelar instrucción<br/>y criterio binario"]
+  I --> M["3. Probar modelos<br/>de barato a caro"]
+  M --> T["4. Tabla: aciertos,<br/>latencia y coste / 1 000"]
+```
+
 1. **Reunir diez casos reales, no inventados.** Se toman de la cola de verdad, preferiblemente los aburridos y los que dieron problemas. Un banco de casos fáciles mide lo que ya se sabía.
 2. **Escribir la respuesta correcta de cada uno, a mano, antes de probar nada.** Quien conoce la tarea la escribe; si hay discusión sobre cuál es la respuesta correcta, ese caso no entra en el banco todavía. Este paso es el que casi nadie hace y es el que convierte el ejercicio en una prueba.
 3. **Fijar el criterio de aceptación por caso, binario.** Correcto o incorrecto, sin notas del uno al diez: con tres modelos y diez casos, las notas intermedias solo generan discusión. Si un caso admite dos respuestas válidas, se anota cuáles.

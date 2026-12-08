@@ -19,6 +19,7 @@ lychee-out/
 
 # Sitio estático (MkDocs Material)
 site/
+.site_docs/
 .cache/
 
 # Notas y borradores locales (no públicos)

@@ -4,6 +4,11 @@ Todas las entregas del proyecto, con su fecha y su contenido. Una entrada por Re
 
 ## Sin publicar
 
+### Añadido
+
+- **Sitio web estático en GitHub Pages (MkDocs Material):** configuración en `mkdocs.yml`, paleta personalizada en `assets/extra.css`, `requirements-docs.txt`, `scripts/prepare_site.py` y despliegue automático en `.github/workflows/pages.yml` con soporte nativo para Mermaid y alertas de GitHub (`github-callouts`).
+- **Diagramas Mermaid en Etapa 1 y receta (ES y EN):** árbol de selección de modelo (`01`), estructura prefijo fijo vs. variable (`02`), ventana de contexto y zona de dilución (`03`) y flujo del banco de diez casos (`recetas/banco-de-diez-casos.md`).
+
 ### Cambiado
 
 - **Cambio de cadencia en [`ROADMAP.md`](ROADMAP.md) y [`README.md`](README.md):** se sustituye el calendario semanal fijo por entregas por hitos completos y se actualiza el apartado «Autoría» con el perfil profesional del autor.

@@ -10,8 +10,8 @@
 **AI Atlas** (`https://github.com/JDombriz/ai-atlas`, público, rama `main`) es un repositorio de documentación sobre inteligencia artificial en español (canónico) con traducción simultánea al inglés (`*.en.md`), organizado en seis etapas (`camino/`), catálogo de recursos (`catalogo/`), recetas (`recetas/`) y referencia (`referencia/`).
 
 ### Estado verificado (2026-12-08)
-- **Git local vs. remoto:** sincronizados en `e2e2ed20ff3f9dd3391c965bb9c4206d06f2e575` (último *push*: `2026-10-22`).
-- **Cambios locales sin commitear (Hito 1 listo para revisión humana):** `.gitignore` (`_trabajo/` ignorado), `README.md`, `ROADMAP.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, `camino/etapa-0-fundamentos/practica.md`, `catalogo/modelos/gemini-4-argon.md` (`estado: en-revision`), índices regenerados y la documentación en `docs/`.
+- **Git local vs. remoto:** `origin/main` en `80a2a21` (Hito 1 fusionado mediante PR #1). Hito 2 preparado en local pendiente de revisión/publicación.
+- **Cambios locales sin commitear (Hito 2):** `mkdocs.yml`, `assets/extra.css`, `requirements-docs.txt`, `scripts/prepare_site.py`, `.github/workflows/pages.yml`, diagramas Mermaid (ES/EN) en páginas 1–3 de Etapa 1 y `recetas/banco-de-diez-casos.md`, blindaje de scripts frente a `.site_docs`/`.venv`/`site`, y actualización de `ROADMAP.md`, `CHANGELOG.md` y `docs/HANDOFF.md`.
 - **Releases en GitHub:** `v0.1` (Etapa 0 completa, 10-oct-2026). Entrega 1 publicada sin release el 22-oct-2026.
 - **Contenido publicado:**
   - Etapa 0 completa (`publicada`, 6 páginas + índice + práctica + recursos + `00-punto-de-partida.md`, en ES/EN).
@@ -41,6 +41,7 @@ python3 scripts/check_frontmatter.py
 python3 scripts/check_relative_links.py
 python3 scripts/check_verbatim.py
 python3 scripts/build_index.py
+python3 scripts/prepare_site.py && NO_MKDOCS_2_WARNING=1 .venv/bin/mkdocs build --strict
 ```
 
 - **Archivos generados automáticamente (no editar a mano):** [INDEX.md](../INDEX.md), [GLOSSARY.md](../GLOSSARY.md) y [llms.txt](../llms.txt).
@@ -72,8 +73,8 @@ python3 scripts/build_index.py
 
 ## 6. Próximos pasos para la siguiente sesión
 
-1. **Revisar y publicar Hito 1** (cambios listos en local en rama/commit tras visto bueno humano) y completar la tarea manual pendiente en GitHub (*Settings → Social preview* con `assets/social-preview.jpg`).
-2. **Ejecutar Hito 2 — Sitio web estático y capa visual** (decisión confirmada: **MkDocs Material** en GitHub Pages):
-   - Configurar `mkdocs.yml` y el workflow de despliegue a GitHub Pages sin duplicar los `.md` existentes.
-   - Añadir diagramas Mermaid en las páginas 1–3 de la Etapa 1 y en `recetas/banco-de-diez-casos.md`.
-3. **Ejecutar Hito 3 (`Release v0.2`)** — páginas 4–5 y práctica de la Etapa 1 + script ejecutable en Python y plantilla copiable para `recetas/banco-de-diez-casos.md`.
+1. **Publicar Hito 2** (crear rama/PR y fusionar en `main`) y activar **GitHub Pages → Source: GitHub Actions** en *Settings → Pages* del repositorio (además de subir `assets/social-preview.jpg` en *Settings → Social preview*).
+2. **Ejecutar Hito 3 (`Release v0.2`):**
+   - Redactar páginas 4 (*coste de un uso repetido*) y 5 (*límites*) + práctica de cierre de la Etapa 1 (ES y EN).
+   - Añadir script ejecutable en Python y plantilla copiable (CSV/Markdown) a `recetas/banco-de-diez-casos.md`.
+3. **Ejecutar Hito 4 (`v0.3+`):** abrir `referencia/decisiones/` con las 5 ADRs de criterio técnico-negocio y avanzar Etapa 2.

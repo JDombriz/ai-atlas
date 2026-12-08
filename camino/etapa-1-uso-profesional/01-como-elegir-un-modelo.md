@@ -49,6 +49,19 @@ Cuando la respuesta es sí, o cuando el modelo es de pesos abiertos y corre en c
 
 **Cuarta: ¿qué pasa si falla?** Si el fallo es caro, el modelo no puede ser el único filtro: hace falta revisión humana, y esa revisión hay que meterla en la cuenta. Un sistema que acierta el 92 % y necesita revisar el 8 % restante es más barato que uno que acierta el 96 % y cuesta el doble por llamada, casi siempre.
 
+```mermaid
+flowchart TD
+  S{"¿Los datos pueden<br/>salir de casa?"}
+  S -- "No" --> L["Pesos abiertos en casa<br/>o no usar un modelo"]
+  S -- "Sí" --> D{"¿La tarea es<br/>determinista?"}
+  D -- "Sí" --> R["Regla o consulta<br/>(sin modelo)"]
+  D -- "No" --> B["Probar primero el modelo<br/>más barato con 10 casos reales"]
+  B --> A{"¿Cumple el umbral<br/>de acierto escrito?"}
+  A -- "Sí" --> F["Elegido: calcular coste<br/>por 1 000 casos y revisión"]
+  A -- "No" --> U["Subir un escalón de modelo<br/>y repetir los mismos 10 casos"]
+  U --> A
+```
+
 ## Lo que cuesta cada uno, en octubre de 2026
 
 Precios por millón de tokens, verificados en las páginas de cada fabricante el 2026-10-22. La columna de contexto es la ventana que declara el fabricante.
