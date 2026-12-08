@@ -44,24 +44,20 @@
 
 ## 3. Backlog clasificado y hoja de ruta por hitos
 
-### Hito 1 — Higiene, reposicionamiento y deuda inmediata (`v0.1.x`)
+### Hito 1 — Higiene, reposicionamiento y deuda inmediata (`v0.1.x`) — *Completado (2026-12-08)*
 
-- **[Correctivo · `prioridad:alta`]** Actualizar [ROADMAP.md](../ROADMAP.md), [README.md](../README.md) y [CHANGELOG.md](../CHANGELOG.md) para sustituir el ritmo semanal vencido por publicación por hitos, explicando el cambio con transparencia.
-- **[Correctivo · `prioridad:alta`]** Revisar las fichas de `catalogo/modelos/` (verificadas el `2026-10-22`, con cambio de precio de `Gemini 4 Argon` el `2026-12-01`): actualizar o reformular para que no dependan de tarifas vivas.
-- **[Correctivo · `prioridad:media`]** Unificar tratamiento al lector en [camino/etapa-0-fundamentos/practica.md](../camino/etapa-0-fundamentos/practica.md) (*usted* → *tú*) y su versión inglesa si aplica.
-- **[Correctivo · `prioridad:alta`]** Añadir `_trabajo/` a [.gitignore](../.gitignore) para evitar subir borradores internos por accidente.
-- **[Correctivo · `prioridad:baja`]** Subir `assets/social-preview.jpg` en GitHub (*Settings → Social preview*, tarea manual).
-- **[Refactor · `prioridad:media`]** Limpiar la raíz del repositorio y reescribir el bloque «Autoría» de [README.md](../README.md) para presentar el perfil profesional elástico (especialista híbrido técnico-negocio en automatización e IA + enlace a LinkedIn, sin datos confidenciales de empresa/clientes).
+- [x] **[Correctivo · `prioridad:alta`]** Actualizar [ROADMAP.md](../ROADMAP.md), [README.md](../README.md) y [CHANGELOG.md](../CHANGELOG.md) para sustituir el ritmo semanal vencido por publicación por hitos, explicando el cambio con transparencia.
+- [x] **[Correctivo · `prioridad:alta`]** Revisar las fichas de `catalogo/modelos/` (`gemini-4-argon.md` pasada a `estado: en-revision` tras cumplirse el cambio de tarifa del `2026-12-01`) y cambiar el enfoque en `ROADMAP.md` para no depender de tarifas vivas.
+- [x] **[Correctivo · `prioridad:media`]** Unificar tratamiento al lector en [camino/etapa-0-fundamentos/practica.md](../camino/etapa-0-fundamentos/practica.md) (*usted* → *tú*).
+- [x] **[Correctivo · `prioridad:alta`]** Añadir `_trabajo/` a [.gitignore](../.gitignore) para evitar subir borradores internos por accidente.
+- [x] **[Correctivo · `prioridad:baja`]** Subir `assets/social-preview.jpg` en GitHub (*Settings → Social preview*).
+- [x] **[Refactor · `prioridad:media`]** Reescribir el bloque «Autoría» de [README.md](../README.md) para presentar el perfil profesional elástico (sin datos confidenciales ni mención a certificaciones).
 
-### Hito 2 — Experiencia amigable: sitio estático + capa visual
+### Hito 2 — Experiencia amigable: sitio estático + capa visual — *Completado (2026-12-08)*
 
-- **[Evolutivo · `prioridad:alta`]** Publicar el atlas como sitio web estático automático en **GitHub Pages** compilado desde los `.md` existentes (opción recomendada: **MkDocs Material** con soporte nativo de Mermaid, *admonitions*, buscador, modo oscuro, ocultación del `frontmatter` YAML y selector ES/EN).
-- **[Evolutivo · `prioridad:alta`]** Incorporar diagramas visuales (Mermaid / SVG) en las páginas de Etapa 1 y la receta:
-  - [01-como-elegir-un-modelo.md](../camino/etapa-1-uso-profesional/01-como-elegir-un-modelo.md): árbol de decisión (datos sensibles → determinismo → empezar por barato → banco de 10 casos).
-  - [02-la-instruccion.md](../camino/etapa-1-uso-profesional/02-la-instruccion.md): anatomía visual de las 5 partes y separación fijo/variable.
-  - [03-el-contexto.md](../camino/etapa-1-uso-profesional/03-el-contexto.md): esquema de la ventana de contexto (prefijo cacheable, datos del caso, zona central de degradación *Lost in the Middle*, pregunta al final).
-  - [recetas/banco-de-diez-casos.md](../recetas/banco-de-diez-casos.md): flujo del método en 4 pasos.
-- **[Refactor · `prioridad:media`]** Revisar la transición de tono entre Etapa 0 y Etapa 1 para mantener cercanía y ejemplos concretos sin perder rigor técnico.
+- [x] **[Evolutivo · `prioridad:alta`]** Publicar el atlas como sitio web estático automático en **GitHub Pages** con **MkDocs Material** (`https://jdombriz.github.io/ai-atlas/`), paleta **Sunset**, logotipo SVG y favicon propios, tipografía `Inter` + `JetBrains Mono`, portada *landing* con *grid cards*, 28 bandas SVG y nuevas `banner.jpg` / `social-preview.jpg`.
+- [x] **[Evolutivo · `prioridad:alta`]** Incorporar diagramas Mermaid (ES y EN) en las páginas 1–3 de la Etapa 1 y en [recetas/banco-de-diez-casos.md](../recetas/banco-de-diez-casos.md).
+- [ ] **[Refactor · `prioridad:media`]** Revisar la transición de tono entre Etapa 0 y Etapa 1 al cerrar las páginas 4–5 (trasladado a Hito 3).
 
 ### Hito 3 — Cierre de la Etapa 1 con código ejecutable (`Release v0.2`)
 
